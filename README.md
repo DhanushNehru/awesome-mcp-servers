@@ -54,6 +54,7 @@
 - [mcpindex](https://github.com/mcpindex-ai/mcpindex-web) - The agent-native index of MCP servers — discovery layer over the official MCP registry.
 - [UIZZE](https://uizze.com) - Codex-first hosted MCP for researching real web and iOS UI references, creating design contracts, and validating, auditing, and critiquing rendered interfaces.
 - [x402-cloudflare-starter](https://github.com/ANAMIZED/x402-cloudflare-starter) - Cloudflare Workers starter for USDC x402 micropayments on Base and Solana.
+- [deed.page](https://github.com/f-o-x11/deed-page-skill) - Hosted Streamable HTTP server (`https://deed.page/mcp`) that publishes HTML or a static folder to a permanent public URL, then updates, versions, or deletes it. No account or API key to start.
 
 ## AI Agents
 
