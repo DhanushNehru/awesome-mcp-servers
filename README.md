@@ -121,6 +121,8 @@
 
 - [Poptin](https://github.com/Poptin-LTD/Poptin-MCP) - Official hosted MCP server to create email campaigns, build subscriber segments, and analyze email, popup, and form performance. Requires a Poptin account and OAuth sign-in.
 
+- [Transformer.gg](https://transformer.gg/?utm_source=dhanushnehru&utm_medium=referral&utm_campaign=backlinks&utm_content=listing) - Hosted MCP server for booking sponsored posts from X creators. Paste a website, get matching creators and a suggested price, and send offers from Claude, Codex or any MCP client. Streamable HTTP at `https://transformer.gg/mcp`. Free to join, with a 20% fee on paid offers. [Repo](https://github.com/NBV-AppFactory/transformer-mcp).
+
 ## Productivity & Collaboration
 
 - [Orbit by Noveum](https://orbit.noveum.ai/mcp) - Hosted Streamable HTTP server for issues, projects, sprints, docs and files with workspace-scoped OAuth.
