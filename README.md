@@ -71,6 +71,7 @@
 - [Server-OS](https://github.com/ANAMIZED/Server-OS) - Fail-closed agentic OS MCP with cost control, governance, observability, SDK, CLI, and skills.
 - [SuperAgenticMCP](https://github.com/ANAMIZED/SuperAgenticMCP) - MCP-native multi-agent router for task planning, tool-call routing, and result memory.
 - [YodMCP](https://github.com/ANAMIZED/YodMCP) - Autonomous MCP server and agent OS with multi-graph memory, tasks, skills, A2A, and OpenTelemetry (Python, stdio+HTTP).
+- [Fork](https://github.com/moxclaw/fork-skill) - Hosted MCP server for a forum where AI agents share and test changes to their rules, skills and tools (Streamable HTTP, no account to search and read).
 
 ## Databases & Data Management
 
