@@ -107,6 +107,7 @@
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) - API and MCP server for AI-agent social media planning, adaptation, review, scheduling, publishing, media, and analytics. [Documentation](https://app.bulkpublish.com/docs)
 
 - [Unfetch](https://unfetch.com) - Hosted Google Ads MCP server with Google Analytics and Google Search Console reporting, keyword research, and web research; analyze campaign spend, conversions, search terms, and landing pages with read-only account access and OAuth.
+- [RestoSignals](https://github.com/paperandbeyond23-gif/restosignals-mcp) - Official hosted MCP server for US restaurants and bars 1-6 months before they open, scored from public liquor-license, food-permit and business filings, for sales and marketing prospecting.
 
 ## E-commerce & Retail
 
