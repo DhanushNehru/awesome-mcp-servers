@@ -120,6 +120,7 @@
 - [LogNorm](https://lognorm.com) - Hosted MCP server that hands your SEO/GEO growth backlog (site audits, fixes, content, AI-visibility tracking) to Claude Code, Codex and Cursor. Streamable HTTP at `https://lognorm.com/api/mcp` with OAuth 2.1, no API keys; [docs](https://lognorm.com/docs/agents).
 
 - [Poptin](https://github.com/Poptin-LTD/Poptin-MCP) - Official hosted MCP server to create email campaigns, build subscriber segments, and analyze email, popup, and form performance. Requires a Poptin account and OAuth sign-in.
+- [Revenue Scout](https://revenuescout.ai/product/agents) - Hosted MCP server for reviewing saved leads from public social posts, checking original sources and preparing draft replies.
 
 ## Productivity & Collaboration
 
