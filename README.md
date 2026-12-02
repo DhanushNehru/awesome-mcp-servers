@@ -99,6 +99,7 @@
 
 ## Analytics & Marketing
 
+- [Rivalead](https://rivalead.com/integrations/mcp-server) - Track competitor pricing and product changes, compare positioning, and prepare sales battlecards using a Rivalead workspace token.
 - [AgentSEO](https://www.agentseo.dev/seo-mcp-server) - Hosted SEO MCP server for keyword research, SERP analysis, rank tracking, site audits and AI search visibility for answer engine optimization (AEO). Live requests require an API key and usage credits.
 - [Formo](https://formo.so) - Official hosted MCP server for read-only product and onchain analytics, including KPIs, SQL, funnels, retention, revenue, and wallet profiles. [Docs](https://docs.formo.so/mcp/overview).
 - [LLM Pulse](https://github.com/LLM-Pulse/llmpulse-mcp) - AI search visibility analytics over MCP for brand mentions, citations, sentiment, share of voice, tracked prompts, recommendations, and AI-referred traffic.
