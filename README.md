@@ -107,6 +107,7 @@
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) - API and MCP server for AI-agent social media planning, adaptation, review, scheduling, publishing, media, and analytics. [Documentation](https://app.bulkpublish.com/docs)
 
 - [Unfetch](https://unfetch.com) - Hosted Google Ads MCP server with Google Analytics and Google Search Console reporting, keyword research, and web research; analyze campaign spend, conversions, search terms, and landing pages with read-only account access and OAuth.
+- [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted MCP server to query connected ad and web analytics data and compare campaign spend and ROAS across channels. Requires an Improvado account and OAuth sign-in.
 
 ## E-commerce & Retail
 
