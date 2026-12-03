@@ -96,6 +96,7 @@
 - [Puppeteer MCP](https://github.com/modelcontextprotocol/servers) - Browser automation to interact with dynamic web pages.
 - [AISOTools MCP](https://aisotools.com/mcp) - Hosted MCP server to search, compare, and find alternatives across an AI tool catalog (21 categories). No API key required.
 - [Tanod MCP](https://tanod.dev/mcp) - Hosted remote MCP with pay-per-call tools (x402 USDC on Base or Polygon, free daily allowance per IP) for web page to Markdown, screenshots, web search, PDF and image processing, and DNS and TLS lookups.
+- [AI Training Pay MCP](https://www.aitrainingpay.com/developers) - Hosted remote MCP server (`https://www.aitrainingpay.com/api/mcp`) to search open AI training jobs from 16 platforms' public job boards, with the hourly pay each listing states and pay medians by field and platform. Read-only, no API key.
 
 ## Analytics & Marketing
 
