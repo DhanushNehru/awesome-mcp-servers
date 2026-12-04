@@ -120,7 +120,7 @@
 - [LogNorm](https://lognorm.com) - Hosted MCP server that hands your SEO/GEO growth backlog (site audits, fixes, content, AI-visibility tracking) to Claude Code, Codex and Cursor. Streamable HTTP at `https://lognorm.com/api/mcp` with OAuth 2.1, no API keys; [docs](https://lognorm.com/docs/agents).
 
 - [Poptin](https://github.com/Poptin-LTD/Poptin-MCP) - Official hosted MCP server to create email campaigns, build subscriber segments, and analyze email, popup, and form performance. Requires a Poptin account and OAuth sign-in.
-- [MimikFlow](https://mimikflow.com/features/mcp) - Official hosted MCP server for sales prospecting: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email, WhatsApp and phone, replies to approve and booked meetings. Streamable HTTP at `https://mimikflow.com/api/mcp` with OAuth 2.1; paid, 14-day free trial.
+- [MimikFlow](https://mimikflow.com/features/mcp) - Official hosted MCP server for sales prospecting: work hot leads (dated buying signals, post engagers, profile visitors), multichannel follow-up across LinkedIn, email and WhatsApp, who to call first, replies to approve and booked meetings. Streamable HTTP at `https://mimikflow.com/api/mcp` with OAuth 2.1; paid, 14-day free trial.
 
 ## Productivity & Collaboration
 
