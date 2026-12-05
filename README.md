@@ -96,6 +96,7 @@
 - [Puppeteer MCP](https://github.com/modelcontextprotocol/servers) - Browser automation to interact with dynamic web pages.
 - [AISOTools MCP](https://aisotools.com/mcp) - Hosted MCP server to search, compare, and find alternatives across an AI tool catalog (21 categories). No API key required.
 - [Tanod MCP](https://tanod.dev/mcp) - Hosted remote MCP with pay-per-call tools (x402 USDC on Base or Polygon, free daily allowance per IP) for web page to Markdown, screenshots, web search, PDF and image processing, and DNS and TLS lookups.
+- [Learn AI with Yaakov Tzedek](https://github.com/YaakovTzedek/tzedek-ai-mcp) - Official public, no-auth, read-only hosted MCP for practical AI guides, courses, learning paths and latest AI news from tzedek.me.
 
 ## Analytics & Marketing
 
@@ -107,6 +108,7 @@
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) - API and MCP server for AI-agent social media planning, adaptation, review, scheduling, publishing, media, and analytics. [Documentation](https://app.bulkpublish.com/docs)
 
 - [Unfetch](https://unfetch.com) - Hosted Google Ads MCP server with Google Analytics and Google Search Console reporting, keyword research, and web research; analyze campaign spend, conversions, search terms, and landing pages with read-only account access and OAuth.
+- [DM Magnet AI](https://dmmagnetai.com/mcp) - Official hosted MCP for Facebook and Instagram comment automation (public reply, private message with a link, captured lead). Auth: OAuth 2.1 or API key.
 
 ## E-commerce & Retail
 
@@ -136,6 +138,7 @@
 - [Agentage Memory](https://memory.agentage.io) - Remote, hosted MCP server: one memory shared across every AI you use, mirrored as plain markdown you own. Streamable HTTP at `/mcp` with OAuth 2.1 + PKCE + DCR; tools: memory__search/read/write/edit/list/delete.
 - [Taskhold](https://taskhold.com/?ref=awesome-mcp-servers) - Hosted remote MCP server (OAuth, no API key) for a task list shared by you and your coding agents: they plan steps, report live progress and ask when they're stuck. Paid, 7-day trial.
 - [Enhanciar](https://enhanciar.in/mcp) - Hosted remote MCP server (Streamable HTTP, API key) for a company brain: answers questions from your Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link on every answer. Paid plans.
+- [OKDOC AI](https://okdocai.com/api/mcp) - Official hosted MCP for e-signature and document automation: create, send, track and sign documents with payments (38 tools). Auth: OAuth or API key.
 
 ## Security & OSINT
 
@@ -149,6 +152,7 @@
 - [Xquik MCP Server](https://github.com/Xquik-dev/x-twitter-scraper) - X/Twitter data and automation MCP server for tweet search, user lookup, follower export, media download, monitors, webhooks, and confirmation-gated write actions.
 - [mcp-guard](https://github.com/SaravanaGuhan/mcp-guard) - Comprehensive security scanner for Model Context Protocol (MCP) servers.
 - [agentcheck](https://github.com/DhanushNehru/agentcheck) - Zero-dep CLI + GitHub Action that scans MCP configs and AI-agent instruction files (CLAUDE.md, AGENTS.md, .cursor/rules) for hidden prompt injection: invisible unicode decoded in the report, exfil commands, poisoned tool configs.
+- [BALMAS AI](https://github.com/YaakovTzedek/balmas-mcp) - Official local read-only MCP (`npx -y balmas-mcp`) that anonymizes files on your machine before an AI agent reads them.
 
 ## Sports Data
 
@@ -164,6 +168,7 @@
 - [VideoGen](https://github.com/video-gen/videogen-mcp) - Official [VideoGen MCP server](https://videogen.io/videogen-mcp) for creating and editing videos, images, voiceovers, music, and avatars through local stdio or hosted HTTP with OAuth/API keys.
 - [VideoOverlayKit](https://github.com/alichherawalla/video-overlay-kit) - Renders 4-6s animated b-roll overlay videos (mp4) for short-form social (LinkedIn, IG Reels, YouTube Shorts, TikTok) and landscape YouTube. Paste your script into Claude Code / Cursor / Codex; the MCP server writes the scene spec and renders the mp4. Built on Remotion + Tabler + Lottie. Free, MIT, local.
 - [VidWords](https://github.com/haljishi/vidwords-mcp) - Remote MCP server for YouTube video: searches transcripts across a whole channel, reads captions, and analyzes a video's frames, returning answers with citable timestamps. Streamable HTTP with OAuth 2.1.
+- [Reelsi](https://reelsi.ai/mcp) - Official hosted MCP to create reels, check status and request changes. Auth: OAuth 2.1 or API key. First reel is free; usage billed at $1 per credit.
 
 ## Travel
 
