@@ -107,6 +107,7 @@
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) - API and MCP server for AI-agent social media planning, adaptation, review, scheduling, publishing, media, and analytics. [Documentation](https://app.bulkpublish.com/docs)
 
 - [Unfetch](https://unfetch.com) - Hosted Google Ads MCP server with Google Analytics and Google Search Console reporting, keyword research, and web research; analyze campaign spend, conversions, search terms, and landing pages with read-only account access and OAuth.
+- [SocialMediaScraper MCP](https://github.com/aistudio12/socialmediascraper-mcp-node) - MIT local stdio server to inspect a dated 197-operation social-data catalog, validate parameters and preview unsent requests. Live retrieval requires a customer key, prepaid credits and explicit opt-in; disabled by default. [Docs](https://socialmediascraper.org/docs/).
 
 ## E-commerce & Retail
 
