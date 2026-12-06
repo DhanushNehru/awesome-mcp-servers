@@ -60,6 +60,7 @@
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding-agent run beneath the harness and replays it offline from the recorded bytes with no model called; the MCP server serves the trace store over stdio so an agent can list, read, diff and replay its own runs. Install with `npm install --global orcareplay`, then `orca mcp`.
 
 - [Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals) - Read-only, keyless MCP for GPU rental price comparison across tracked providers, with cited rates and each price's age. Install: `uvx lantern-works-deals-mcp`. Docs: https://thelanternworks.com/for-agents/?ref=gh-dhanushmcp
+- [DIYPets](https://github.com/smresponsibilities/diypets) - Cross-platform Rust desktop pet with a local MCP server for Claude, Cursor, and Codex: reactions, speech bubbles, toys, and herds of up to 8 pets.
 
 ## AI Agents
 
