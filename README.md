@@ -107,7 +107,7 @@
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) - API and MCP server for AI-agent social media planning, adaptation, review, scheduling, publishing, media, and analytics. [Documentation](https://app.bulkpublish.com/docs)
 
 - [Unfetch](https://unfetch.com) - Hosted Google Ads MCP server with Google Analytics and Google Search Console reporting, keyword research, and web research; analyze campaign spend, conversions, search terms, and landing pages with read-only account access and OAuth.
-- [DropSlop](https://github.com/DropSlop/dropslop-mcp) - Hosted MCP server, an AI-writing checker: marks the sentences and phrases in a text that read as AI-written, so a person can fix them. Streamable HTTP at `https://dropslop.ai/mcp`; no key needed for a few calls a day. The linked repo (MIT) has setup docs and an Agent Skill; the server code is not public.
+- [DropSlop](https://github.com/DropSlop/dropslop-mcp) - Hosted MCP server, an AI-writing checker: marks the sentences and phrases in a text that read as AI-written, so a person can fix them. Streamable HTTP at `https://dropslop.ai/mcp`; no key needed for a few calls a day. The linked repo adds an MIT stdio bridge (Python, `stdio/`, Dockerfile) that forwards to the hosted server.
 
 ## E-commerce & Retail
 
