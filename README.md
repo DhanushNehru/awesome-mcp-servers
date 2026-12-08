@@ -136,6 +136,7 @@
 - [Agentage Memory](https://memory.agentage.io) - Remote, hosted MCP server: one memory shared across every AI you use, mirrored as plain markdown you own. Streamable HTTP at `/mcp` with OAuth 2.1 + PKCE + DCR; tools: memory__search/read/write/edit/list/delete.
 - [Taskhold](https://taskhold.com/?ref=awesome-mcp-servers) - Hosted remote MCP server (OAuth, no API key) for a task list shared by you and your coding agents: they plan steps, report live progress and ask when they're stuck. Paid, 7-day trial.
 - [Enhanciar](https://enhanciar.in/mcp) - Hosted remote MCP server (Streamable HTTP, API key) for a company brain: answers questions from your Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link on every answer. Paid plans.
+- [doc.cheap](https://doc.cheap/mcp) - Hosted Streamable HTTP server (or local stdio via `npx -y @doc-cheap/mcp`) that reads passports, national ID cards and driver's licences from a photo or scan into structured JSON, MRZ included. A public sandbox key for test images; an account gets 100 free recognitions every month.
 
 ## Security & OSINT
 
