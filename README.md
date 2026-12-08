@@ -113,6 +113,8 @@
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local macOS CLI and stdio MCP payments with foreground owner approval for signing.
 - [Packrift MCP](https://github.com/Packrift/packrift-mcp) - Packaging catalog search, pricing, inventory, and cart URLs.
 - [Zovo Invoice Generator](https://github.com/theluckystrike/mcp-invoice-generator) - Invoice creation, line items, totals, and PDF-ready billing documents over MCP.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed keyless docs MCP (`imbawallet.com/mcp/docs`) and Ed25519 prepaid spend MCP (`imbawallet.com/mcp/spend`) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints.
+
 
 ## Marketing & Advertising
 
