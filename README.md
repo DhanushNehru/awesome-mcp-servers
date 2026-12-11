@@ -99,6 +99,7 @@
 
 ## Analytics & Marketing
 
+- [Leadsets](https://www.leadsets.ai/mcp) - Hosted MCP server for B2B people and company search, contact enrichment, work-email verification and company/jobs page scraping. Streamable HTTP at `https://mcp.leadsets.ai` with OAuth; free plan, paid plans from USD 29 per month. [Docs](https://www.leadsets.ai/docs/mcp).
 - [AgentSEO](https://www.agentseo.dev/seo-mcp-server) - Hosted SEO MCP server for keyword research, SERP analysis, rank tracking, site audits and AI search visibility for answer engine optimization (AEO). Live requests require an API key and usage credits.
 - [Formo](https://formo.so) - Official hosted MCP server for read-only product and onchain analytics, including KPIs, SQL, funnels, retention, revenue, and wallet profiles. [Docs](https://docs.formo.so/mcp/overview).
 - [LLM Pulse](https://github.com/LLM-Pulse/llmpulse-mcp) - AI search visibility analytics over MCP for brand mentions, citations, sentiment, share of voice, tracked prompts, recommendations, and AI-referred traffic.
