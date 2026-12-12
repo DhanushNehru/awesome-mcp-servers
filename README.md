@@ -149,6 +149,7 @@
 - [Xquik MCP Server](https://github.com/Xquik-dev/x-twitter-scraper) - X/Twitter data and automation MCP server for tweet search, user lookup, follower export, media download, monitors, webhooks, and confirmation-gated write actions.
 - [mcp-guard](https://github.com/SaravanaGuhan/mcp-guard) - Comprehensive security scanner for Model Context Protocol (MCP) servers.
 - [agentcheck](https://github.com/DhanushNehru/agentcheck) - Zero-dep CLI + GitHub Action that scans MCP configs and AI-agent instruction files (CLAUDE.md, AGENTS.md, .cursor/rules) for hidden prompt injection: invisible unicode decoded in the report, exfil commands, poisoned tool configs.
+- [secuveri](https://github.com/secuveri/claude-plugin) - Hosted MCP server (`https://mcp.secuveri.com/mcp`, OAuth sign-in) with a Claude Code plugin for identity and age verification: create verification links with document and selfie/liveness checks, read results and run sanctions/PEP screening. Free sandbox; data hosted in the EU (Vienna).
 
 ## Sports Data
 
