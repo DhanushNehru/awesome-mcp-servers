@@ -96,6 +96,7 @@
 - [Puppeteer MCP](https://github.com/modelcontextprotocol/servers) - Browser automation to interact with dynamic web pages.
 - [AISOTools MCP](https://aisotools.com/mcp) - Hosted MCP server to search, compare, and find alternatives across an AI tool catalog (21 categories). No API key required.
 - [Tanod MCP](https://tanod.dev/mcp) - Hosted remote MCP with pay-per-call tools (x402 USDC on Base or Polygon, free daily allowance per IP) for web page to Markdown, screenshots, web search, PDF and image processing, and DNS and TLS lookups.
+- [Unhidea Research & Market Intelligence MCP](https://unhidea.com/en/mcp) - Strictly read-only remote Streamable HTTP MCP v2.0 server (`https://mcp.unhidea.com/mcp`) with 11 tools and 8 prompts for institutional equity research commentary, multi-bank briefings, live market flash, calendars, U.S. Congress trades, and SPX options stress.
 
 ## Analytics & Marketing
 
