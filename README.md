@@ -109,6 +109,7 @@
 
 - [Unfetch](https://unfetch.com) - Hosted Google Ads MCP server with Google Analytics and Google Search Console reporting, keyword research, and web research; analyze campaign spend, conversions, search terms, and landing pages with read-only account access and OAuth.
 - [RestoSignals](https://github.com/paperandbeyond23-gif/restosignals-mcp) - Official hosted MCP server for US restaurants and bars 1-6 months before they open, scored from public liquor-license, food-permit and business filings, for sales and marketing prospecting.
+- [BeReach](https://bereach.ai/linkedin-claude) - Official hosted MCP server that finds people and companies matching an ideal customer description, reads profiles, finds buying signals and work emails, and prepares first messages. Streamable HTTP at `https://mcp.bereach.ai/mcp` with OAuth, no API key.
 
 ## E-commerce & Retail
 
