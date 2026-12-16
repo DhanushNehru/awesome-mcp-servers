@@ -96,6 +96,7 @@
 - [Puppeteer MCP](https://github.com/modelcontextprotocol/servers) - Browser automation to interact with dynamic web pages.
 - [AISOTools MCP](https://aisotools.com/mcp) - Hosted MCP server to search, compare, and find alternatives across an AI tool catalog (21 categories). No API key required.
 - [Tanod MCP](https://tanod.dev/mcp) - Hosted remote MCP with pay-per-call tools (x402 USDC on Base or Polygon, free daily allowance per IP) for web page to Markdown, screenshots, web search, PDF and image processing, and DNS and TLS lookups.
+- [gripui](https://github.com/DO-SAY-GO/gripui) - Local CLI and stdio MCP server (`com.gripui/grip`) for driving local Chrome over CDP or Firefox over WebDriver BiDi via structured page state and numbered action refs, with mid-run `human-drives` / `agent-drives` handoff for logins, 2FA, and CAPTCHAs. Paid commercial license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier; [pricing](https://gripui.com)).
 
 ## Analytics & Marketing
 
