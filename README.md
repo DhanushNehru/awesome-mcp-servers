@@ -55,6 +55,7 @@
 - [mcp-compliance](https://github.com/markndg/mcp-probe) - Contract testing and conformance checks for Model Context Protocol (MCP) servers.
 - [mcp-factory](https://github.com/StackkedJohn/mcp-factory) - Generate production-ready MCP servers from API documentation in one command.
 - [mcpindex](https://github.com/mcpindex-ai/mcpindex-web) - The agent-native index of MCP servers — discovery layer over the official MCP registry.
+- [PlugMCP directory MCP](https://github.com/plugmcp-ai/plugmcp-mcp) - MCP server that searches the PlugMCP directory of MCP servers and agent skills, compares servers, and returns the install config for the agent's client. Remote at https://plugmcp.ai/mcp-server or local with npx plugmcp-mcp; no key needed.
 - [UIZZE](https://uizze.com) - Codex-first hosted MCP for researching real web and iOS UI references, creating design contracts, and validating, auditing, and critiquing rendered interfaces.
 - [x402-cloudflare-starter](https://github.com/ANAMIZED/x402-cloudflare-starter) - Cloudflare Workers starter for USDC x402 micropayments on Base and Solana.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding-agent run beneath the harness and replays it offline from the recorded bytes with no model called; the MCP server serves the trace store over stdio so an agent can list, read, diff and replay its own runs. Install with `npm install --global orcareplay`, then `orca mcp`.
