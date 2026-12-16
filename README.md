@@ -169,6 +169,7 @@
 - [VideoOverlayKit](https://github.com/alichherawalla/video-overlay-kit) - Renders 4-6s animated b-roll overlay videos (mp4) for short-form social (LinkedIn, IG Reels, YouTube Shorts, TikTok) and landscape YouTube. Paste your script into Claude Code / Cursor / Codex; the MCP server writes the scene spec and renders the mp4. Built on Remotion + Tabler + Lottie. Free, MIT, local.
 - [VidWords](https://github.com/haljishi/vidwords-mcp) - Remote MCP server for YouTube video: searches transcripts across a whole channel, reads captions, and analyzes a video's frames, returning answers with citable timestamps. Streamable HTTP with OAuth 2.1.
 - [ViralForge](https://github.com/fendouai/ViralForge) — Analyze local video structure and export editable VFML projects through stdio MCP.
+- [Vodka GTA MCP](https://github.com/lpm-ai/vodkagta-mcp) - Local read-only MCP server for VODKA GTA 6 PC hardware compatibility checks, GPU guides, stutter troubleshooting, and frame-time analysis ([guide](https://vodkagta.com/tools/mcp-server)).
 
 ## Travel
 
