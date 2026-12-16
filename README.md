@@ -140,6 +140,7 @@
 - [Taskhold](https://taskhold.com/?ref=awesome-mcp-servers) - Hosted remote MCP server (OAuth, no API key) for a task list shared by you and your coding agents: they plan steps, report live progress and ask when they're stuck. Paid, 7-day trial.
 - [Enhanciar](https://enhanciar.in/mcp) - Hosted remote MCP server (Streamable HTTP, API key) for a company brain: answers questions from your Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link on every answer. Paid plans.
 - [ilolink](https://github.com/wilsonbright/ilolink-mcp) - Official hosted MCP server to publish documents (Markdown, HTML, PDF, images) to shareable links with read analytics, and to read or write a shared team registry of skills, specs, plans and runbooks. Streamable HTTP at `https://mcp.ilolink.com/mcp` with OAuth 2.1 browser sign-in, no API key. Free for one person. Official registry `com.ilolink/mcp`. [Docs](https://ilolink.com/mcp).
+- [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp) - Official zero-API-key hosted Streamable HTTP (`https://mcpmails.com/mcp/physical`, 17 tools) and zero-dependency stdio MCP server for real USPS First-Class letters ($2.49), Handwritten Letters in windowless envelopes with real Forever stamps ($5.99), Certified Mail + Electronic Return Receipt ($12.99), photo postcards ($1.99), and EDDM drops via 1-click Stripe Checkout or HTTP x402 Base USDC. Official registry `com.mcpmails/usps-certified-handwritten-postcards`. [Docs](https://mcpmails.com/physical).
 
 ## Security & OSINT
 
