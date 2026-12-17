@@ -124,6 +124,8 @@
 - [Poptin](https://github.com/Poptin-LTD/Poptin-MCP) - Official hosted MCP server to create email campaigns, build subscriber segments, and analyze email, popup, and form performance. Requires a Poptin account and OAuth sign-in.
 - [Revenue Scout](https://revenuescout.ai/product/agents) - Hosted MCP server for reviewing saved leads from public social posts, checking original sources and preparing draft replies.
 
+- [SeedTopic MCP](https://seedtopic.com/api-docs?lang=en#mcp) - MIT-licensed zero-dependency Python 3.10+ stdio MCP server ([GitHub](https://github.com/Pocketaigc/seedtopic-mcp)) with offline `--demo` mode for pre-checking Reddit drafts against subreddit removal rules, plus optional OpenAPI 3.1 REST API integration for scheduled posting, commenting, and logged-out visibility verification.
+
 ## Productivity & Collaboration
 
 - [Orbit by Noveum](https://orbit.noveum.ai/mcp) - Hosted Streamable HTTP server for issues, projects, sprints, docs and files with workspace-scoped OAuth.
