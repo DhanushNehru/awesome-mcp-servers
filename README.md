@@ -156,6 +156,7 @@
 - [Xquik MCP Server](https://github.com/Xquik-dev/x-twitter-scraper) - X/Twitter data and automation MCP server for tweet search, user lookup, follower export, media download, monitors, webhooks, and confirmation-gated write actions.
 - [mcp-guard](https://github.com/SaravanaGuhan/mcp-guard) - Comprehensive security scanner for Model Context Protocol (MCP) servers.
 - [agentcheck](https://github.com/DhanushNehru/agentcheck) - Zero-dep CLI + GitHub Action that scans MCP configs and AI-agent instruction files (CLAUDE.md, AGENTS.md, .cursor/rules) for hidden prompt injection: invisible unicode decoded in the report, exfil commands, poisoned tool configs.
+- [Webin Studio x402 Intelligence Gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) - Zero-auth hosted Streamable HTTP MCP gateway (17 tools, 29 Base Mainnet USDC x402 endpoints with free previews) for prompt-injection & invisible Unicode firewall, URL SSRF/phishing checks, domain DNS/SPF/DMARC & HTTP headers audits, OSV CVE package/manifest scans, MCP config auditing, and WHOIS/RDAP & SEC/OFAC intelligence.
 
 ## Sports Data
 
