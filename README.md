@@ -23,6 +23,7 @@
 - [Productivity & Collaboration](#productivity--collaboration)
 - [Security & OSINT](#security--osint)
 - [Sports Data](#sports-data)
+- [Financial & Market Data](#financial--market-data)
 - [Creative & Media](#creative--media)
 - [Travel](#travel)
 - [Clients & Integration](#clients--integration)
@@ -164,6 +165,10 @@
 
 - [ParlayAPI](https://github.com/JacobiusMakes/parlay-api-mcp) - Python stdio server for sports odds, player props, public event discovery, and account usage; account data tools require each user's own API key and allowances.
 - [SportsDataHQ](https://github.com/sports-data-hq/sports-data-mcp-server) - Hosted MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket: schedules, play-by-play, stats and ratings, with OAuth sign-in and free monthly credits.
+
+## Financial & Market Data
+
+- [Equibles](https://equibles.com/mcp) - Hosted MCP server for stock research: SEC filings with full-text search, earnings call transcripts, financial statements, 13F and insider holdings, short interest and daily prices. Remote: `https://mcp.equibles.com/mcp` (Streamable HTTP, OAuth or API key). Free tier of 100 requests a day; option chains and intraday prices need a paid plan.
 
 ## Creative & Media
 
