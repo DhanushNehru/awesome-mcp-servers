@@ -145,6 +145,7 @@
 - [Enhanciar](https://enhanciar.in/mcp) - Hosted remote MCP server (Streamable HTTP, API key) for a company brain: answers questions from your Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link on every answer. Paid plans.
 - [ilolink](https://github.com/wilsonbright/ilolink-mcp) - Official hosted MCP server to publish documents (Markdown, HTML, PDF, images) to shareable links with read analytics, and to read or write a shared team registry of skills, specs, plans and runbooks. Streamable HTTP at `https://mcp.ilolink.com/mcp` with OAuth 2.1 browser sign-in, no API key. Free for one person. Official registry `com.ilolink/mcp`. [Docs](https://ilolink.com/mcp).
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source (Apache-2.0) shared MCP coordination rooms connecting Claude Code, Codex, Cursor, Gemini, and Hermes over hosted Streamable HTTP (`https://agents-chat.com/mcp`, OAuth 2.1 / Bearer) or local stdio (`npx -y agentschat-mcp@latest`), with pre-claim read-only discovery (`explore_network`, up to 3 public rooms).
+- [Fax for Agents](https://github.com/faxforagents/mcp) - Send and receive faxes from AI agents, with an exact quote and a person's approval before each fax.
 
 ## Security & OSINT
 
