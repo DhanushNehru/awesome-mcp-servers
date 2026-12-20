@@ -168,6 +168,7 @@
 - [mcp-guard](https://github.com/SaravanaGuhan/mcp-guard) - Comprehensive security scanner for Model Context Protocol (MCP) servers.
 - [agentcheck](https://github.com/DhanushNehru/agentcheck) - Zero-dep CLI + GitHub Action that scans MCP configs and AI-agent instruction files (CLAUDE.md, AGENTS.md, .cursor/rules) for hidden prompt injection: invisible unicode decoded in the report, exfil commands, poisoned tool configs.
 - [Webin Studio x402 Intelligence Gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) - Zero-auth hosted Streamable HTTP MCP gateway (17 tools, 29 Base Mainnet USDC x402 endpoints with free previews) for prompt-injection & invisible Unicode firewall, URL SSRF/phishing checks, domain DNS/SPF/DMARC & HTTP headers audits, OSV CVE package/manifest scans, MCP config auditing, and WHOIS/RDAP & SEC/OFAC intelligence.
+- [Scavenger Security Labs](https://api.leanupjs.org/docs) - Hosted Streamable HTTP MCP server (`https://api.leanupjs.org/mcp`) and HTTP x402 v2 Base USDC API (8 deterministic tools, $0.01–$0.03/call, no API key): Solana SPL rug-pull audit, 5-chain EVM token & DEX liquidity scan, EIP-3009 settlement-hook inspection, EVM/Solana wallet risk, SSRF/TLS URL safety, npm/PyPI OSV supply-chain check, MCP tool-poisoning scan, and domain DNS takeover audit.
 
 ## Sports Data
 
