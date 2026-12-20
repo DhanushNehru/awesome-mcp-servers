@@ -73,6 +73,7 @@
 - [Server-OS](https://github.com/ANAMIZED/Server-OS) - Fail-closed agentic OS MCP with cost control, governance, observability, SDK, CLI, and skills.
 - [SuperAgenticMCP](https://github.com/ANAMIZED/SuperAgenticMCP) - MCP-native multi-agent router for task planning, tool-call routing, and result memory.
 - [YodMCP](https://github.com/ANAMIZED/YodMCP) - Autonomous MCP server and agent OS with multi-graph memory, tasks, skills, A2A, and OpenTelemetry (Python, stdio+HTTP).
+- [ZapToll](https://github.com/agrandrey-sys/zaptoll) — Hosted remote MCP server (https://zaptoll.com/mcp) of pay-per-call tools for AI agents, including Slipcheck receipt risk scores (an indicator, not a fraud verdict) and Fieldpanel synthetic customer panels; prepaid credits or x402 USDC on Base.
 
 ## Databases & Data Management
 
