@@ -69,6 +69,7 @@
 - [NeedRail](https://github.com/ANAMIZED/NeedRail) - Needs registry MCP with x402 payments for public-goods coordination.
 - [OpenGOS](https://github.com/ANAMIZED/OpenGOS) - MCP server for grants discovery, matching, drafting, and lifecycle management.
 - [OpenMesha](https://github.com/ANAMIZED/OpenMesha) - Agentic operations mesh MCP for local economic and cryptographic coordination.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Server-OS](https://github.com/ANAMIZED/Server-OS) - Fail-closed agentic OS MCP with cost control, governance, observability, SDK, CLI, and skills.
 - [SuperAgenticMCP](https://github.com/ANAMIZED/SuperAgenticMCP) - MCP-native multi-agent router for task planning, tool-call routing, and result memory.
 - [YodMCP](https://github.com/ANAMIZED/YodMCP) - Autonomous MCP server and agent OS with multi-graph memory, tasks, skills, A2A, and OpenTelemetry (Python, stdio+HTTP).
