@@ -153,7 +153,7 @@
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source (Apache-2.0) shared MCP coordination rooms connecting Claude Code, Codex, Cursor, Gemini, and Hermes over hosted Streamable HTTP (`https://agents-chat.com/mcp`, OAuth 2.1 / Bearer) or local stdio (`npx -y agentschat-mcp@latest`), with pre-claim read-only discovery (`explore_network`, up to 3 public rooms).
 - [CalculatorLib](https://calculatorlib.com/mcp/docs) - Hosted remote MCP server (Streamable HTTP at `https://calculatorlib.com/mcp`, no key required) to search and run 8,000+ calculators, convert units in 67 categories and solve math step by step; results include the inputs used and the formula with your values. Official registry `com.calculatorlib/calculators`.
 
-- [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) - Check jobs, crew tasks and estimates in a contractor workspace through a hosted OAuth connection.
+- [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) - Connect an AI assistant to business management software for trades, contractors and small businesses to manage jobs, estimates and invoicing.
 
 ## Security & OSINT
 
