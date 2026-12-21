@@ -60,17 +60,21 @@
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding-agent run beneath the harness and replays it offline from the recorded bytes with no model called; the MCP server serves the trace store over stdio so an agent can list, read, diff and replay its own runs. Install with `npm install --global orcareplay`, then `orca mcp`.
 
 - [Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals) - Read-only, keyless MCP for GPU rental price comparison across tracked providers, with cited rates and each price's age. Install: `uvx lantern-works-deals-mcp`. Docs: https://thelanternworks.com/for-agents/?ref=gh-dhanushmcp
+- [Upsteady](https://www.upsteady.app) - Remote MCP server for uptime monitoring: agents create/manage monitors, status pages and alert channels; majority-confirmed alerts from 12 regions, free tier included.
 
 ## AI Agents
 
 - [Aident Loadout](https://github.com/Aident-AI/aident-skill) - Remote MCP connecting AI agents to 1,000+ apps and 400+ skills with Vault-protected credentials, one balance, and full audit.
+- [App Weft](https://github.com/vishalbg02/AppWeft) - Share selected files and a review thread between Claude Code and Codex through a local MCP server.
 - [LRSI](https://github.com/ANAMIZED/LRSI) - Local recursive self-improvement OS MCP with a closed-loop runtime core.
 - [NeedRail](https://github.com/ANAMIZED/NeedRail) - Needs registry MCP with x402 payments for public-goods coordination.
 - [OpenGOS](https://github.com/ANAMIZED/OpenGOS) - MCP server for grants discovery, matching, drafting, and lifecycle management.
 - [OpenMesha](https://github.com/ANAMIZED/OpenMesha) - Agentic operations mesh MCP for local economic and cryptographic coordination.
+- [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) - MCP discovery of models, prices and documentation for a privacy-focused AI router with no registration, including uncensored models and abliterated routes.
 - [Server-OS](https://github.com/ANAMIZED/Server-OS) - Fail-closed agentic OS MCP with cost control, governance, observability, SDK, CLI, and skills.
 - [SuperAgenticMCP](https://github.com/ANAMIZED/SuperAgenticMCP) - MCP-native multi-agent router for task planning, tool-call routing, and result memory.
 - [YodMCP](https://github.com/ANAMIZED/YodMCP) - Autonomous MCP server and agent OS with multi-graph memory, tasks, skills, A2A, and OpenTelemetry (Python, stdio+HTTP).
+- [ZapToll](https://github.com/agrandrey-sys/zaptoll) — Hosted remote MCP server (https://zaptoll.com/mcp) of pay-per-call tools for AI agents, including Slipcheck receipt risk scores (an indicator, not a fraud verdict) and Fieldpanel synthetic customer panels; prepaid credits or x402 USDC on Base.
 
 ## Databases & Data Management
 
@@ -96,17 +100,23 @@
 - [Puppeteer MCP](https://github.com/modelcontextprotocol/servers) - Browser automation to interact with dynamic web pages.
 - [AISOTools MCP](https://aisotools.com/mcp) - Hosted MCP server to search, compare, and find alternatives across an AI tool catalog (21 categories). No API key required.
 - [Tanod MCP](https://tanod.dev/mcp) - Hosted remote MCP with pay-per-call tools (x402 USDC on Base or Polygon, free daily allowance per IP) for web page to Markdown, screenshots, web search, PDF and image processing, and DNS and TLS lookups.
+- [Keenable MCP](https://github.com/keenableai/keenable-mcp) - Official hosted MCP server for web search with ranked results and page fetch as clean markdown (`search_web_pages`, `fetch_page_content`), at `https://api.keenable.ai/mcp` with an API key.
+- [gripui](https://github.com/DO-SAY-GO/gripui) - Local CLI and stdio MCP server (`com.gripui/grip`) for driving local Chrome over CDP or Firefox over WebDriver BiDi via structured page state and numbered action refs, with mid-run `human-drives` / `agent-drives` handoff for logins, 2FA, and CAPTCHAs. Paid commercial license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier; [pricing](https://gripui.com)).
 
 ## Analytics & Marketing
 
+- [Rivalead](https://rivalead.com/integrations/mcp-server) - Track competitor pricing and product changes, compare positioning, and prepare sales battlecards using a Rivalead workspace token.
 - [AgentSEO](https://www.agentseo.dev/seo-mcp-server) - Hosted SEO MCP server for keyword research, SERP analysis, rank tracking, site audits and AI search visibility for answer engine optimization (AEO). Live requests require an API key and usage credits.
 - [Formo](https://formo.so) - Official hosted MCP server for read-only product and onchain analytics, including KPIs, SQL, funnels, retention, revenue, and wallet profiles. [Docs](https://docs.formo.so/mcp/overview).
 - [LLM Pulse](https://github.com/LLM-Pulse/llmpulse-mcp) - AI search visibility analytics over MCP for brand mentions, citations, sentiment, share of voice, tracked prompts, recommendations, and AI-referred traffic.
 - [GSCmate](https://gscmate.com) - Hosted, read-only Google Search Console MCP server for search analytics, properties, sitemaps, and URL inspection. Uses Google OAuth 2.1; plans start at USD 19 per month.
 - [Autoposting](https://github.com/Autoposting-ai/autoposting-mcp) - Hosted MCP server for social media publishing. Drafts and rewrites posts, generates ideas with AI agents, builds carousels, clips and renders video, searches a knowledge base, and schedules or publishes to X, LinkedIn, Instagram, Threads and YouTube. Streamable HTTP at `https://app.autoposting.ai/mcp` with OAuth 2.1 + DCR; nothing to install locally.
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) - API and MCP server for AI-agent social media planning, adaptation, review, scheduling, publishing, media, and analytics. [Documentation](https://app.bulkpublish.com/docs)
+- [TokPortal](https://developers.tokportal.com/mcp) - Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
 
 - [Unfetch](https://unfetch.com) - Hosted Google Ads MCP server with Google Analytics and Google Search Console reporting, keyword research, and web research; analyze campaign spend, conversions, search terms, and landing pages with read-only account access and OAuth.
+- [RestoSignals](https://github.com/paperandbeyond23-gif/restosignals-mcp) - Official hosted MCP server for US restaurants and bars 1-6 months before they open, scored from public liquor-license, food-permit and business filings, for sales and marketing prospecting.
+- [llms-txt-seo-auditor](https://github.com/thanvantuan/llms-txt-seo-auditor) - Zero-dependency Technical SEO and AI-search auditor (`llms.txt`, JSON-LD, `GPTBot`/`ClaudeBot` `robots.txt`, sitemap) plus Vietnam e-invoice XML and ND 117 settlement tools. Free stateless Streamable HTTP at `https://radar-day-gia.radardaygia.workers.dev/mcp` (no auth or API key); official registry `io.github.thanvantuan/vn-seller-nd117-xml-mcp`.
 
 ## E-commerce & Retail
 
@@ -120,6 +130,9 @@
 - [LogNorm](https://lognorm.com) - Hosted MCP server that hands your SEO/GEO growth backlog (site audits, fixes, content, AI-visibility tracking) to Claude Code, Codex and Cursor. Streamable HTTP at `https://lognorm.com/api/mcp` with OAuth 2.1, no API keys; [docs](https://lognorm.com/docs/agents).
 
 - [Poptin](https://github.com/Poptin-LTD/Poptin-MCP) - Official hosted MCP server to create email campaigns, build subscriber segments, and analyze email, popup, and form performance. Requires a Poptin account and OAuth sign-in.
+- [Revenue Scout](https://revenuescout.ai/product/agents) - Hosted MCP server for reviewing saved leads from public social posts, checking original sources and preparing draft replies.
+- [LinkedCamp](https://github.com/LinkedCamp/linkedcamp-mcp) - Official hosted MCP server for LinkedIn and email outreach: build campaigns and sequences, manage leads, triage the unified inbox and pull reports (133 tools). Streamable HTTP at `https://mcp.linkedcamp.com/mcp` with OAuth 2.1 + PKCE or an API key; requires a LinkedCamp Pro or Agency plan. Official registry `com.linkedcamp/mcp`. [Docs](https://docs.linkedcamp.com/mcp/overview).
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - Hosted remote MCP server (Streamable HTTP at `https://api.traxy.ai/api/v1/mcp`, OAuth) for finding ICP-matched B2B leads and preparing LinkedIn and email outbound, with traxy skills for Claude Code, Cursor and Codex. traxy is the AI GTM engine for B2B teams. [Docs](https://docs.traxy.ai/integrations/ai-clients).
 
 ## Productivity & Collaboration
 
@@ -136,7 +149,12 @@
 - [Agentage Memory](https://memory.agentage.io) - Remote, hosted MCP server: one memory shared across every AI you use, mirrored as plain markdown you own. Streamable HTTP at `/mcp` with OAuth 2.1 + PKCE + DCR; tools: memory__search/read/write/edit/list/delete.
 - [Taskhold](https://taskhold.com/?ref=awesome-mcp-servers) - Hosted remote MCP server (OAuth, no API key) for a task list shared by you and your coding agents: they plan steps, report live progress and ask when they're stuck. Paid, 7-day trial.
 - [Enhanciar](https://enhanciar.in/mcp) - Hosted remote MCP server (Streamable HTTP, API key) for a company brain: answers questions from your Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link on every answer. Paid plans.
-- [Frank AI Researcher](https://github.com/nar-vardanyan/frank-mcp) - Frank is an AI user researcher that runs short voice interviews. Hosted Streamable HTTP server at `https://api.hifrank.ai/mcp` with OAuth 2.1 and PKCE (registry `ai.hifrank/frank`). Works with ChatGPT, Claude, Grok and Muse, plus other MCP clients that support remote servers with OAuth. Free plan: 60 voice minutes a month, no card required.
+- [ilolink](https://github.com/wilsonbright/ilolink-mcp) - Official hosted MCP server to publish documents (Markdown, HTML, PDF, images) to shareable links with read analytics, and to read or write a shared team registry of skills, specs, plans and runbooks. Streamable HTTP at `https://mcp.ilolink.com/mcp` with OAuth 2.1 browser sign-in, no API key. Free for one person. Official registry `com.ilolink/mcp`. [Docs](https://ilolink.com/mcp).
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source (Apache-2.0) shared MCP coordination rooms connecting Claude Code, Codex, Cursor, Gemini, and Hermes over hosted Streamable HTTP (`https://agents-chat.com/mcp`, OAuth 2.1 / Bearer) or local stdio (`npx -y agentschat-mcp@latest`), with pre-claim read-only discovery (`explore_network`, up to 3 public rooms).
+- [CalculatorLib](https://calculatorlib.com/mcp/docs) - Hosted remote MCP server (Streamable HTTP at `https://calculatorlib.com/mcp`, no key required) to search and run 8,000+ calculators, convert units in 67 categories and solve math step by step; results include the inputs used and the formula with your values. Official registry `com.calculatorlib/calculators`.
+
+- [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) - Check jobs, crew tasks and estimates in a contractor workspace through a hosted OAuth connection.
+- [Frank AI Researcher](https://github.com/nar-vardanyan/frank-mcp) - Frank is an AI user researcher that runs short voice interviews. Hosted Streamable HTTP server at `https://api.hifrank.ai/mcp` with OAuth 2.1 and PKCE (registry `ai.hifrank/frank`). Works with ChatGPT, Claude, Grok and Muse, plus other MCP clients that support remote servers with OAuth. Free plan available.
 
 ## Security & OSINT
 
@@ -150,13 +168,17 @@
 - [Xquik MCP Server](https://github.com/Xquik-dev/x-twitter-scraper) - X/Twitter data and automation MCP server for tweet search, user lookup, follower export, media download, monitors, webhooks, and confirmation-gated write actions.
 - [mcp-guard](https://github.com/SaravanaGuhan/mcp-guard) - Comprehensive security scanner for Model Context Protocol (MCP) servers.
 - [agentcheck](https://github.com/DhanushNehru/agentcheck) - Zero-dep CLI + GitHub Action that scans MCP configs and AI-agent instruction files (CLAUDE.md, AGENTS.md, .cursor/rules) for hidden prompt injection: invisible unicode decoded in the report, exfil commands, poisoned tool configs.
+- [Webin Studio x402 Intelligence Gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) - Zero-auth hosted Streamable HTTP MCP gateway (17 tools, 29 Base Mainnet USDC x402 endpoints with free previews) for prompt-injection & invisible Unicode firewall, URL SSRF/phishing checks, domain DNS/SPF/DMARC & HTTP headers audits, OSV CVE package/manifest scans, MCP config auditing, and WHOIS/RDAP & SEC/OFAC intelligence.
+- [Scavenger Security Labs](https://api.leanupjs.org/docs) - Hosted Streamable HTTP MCP server (`https://api.leanupjs.org/mcp`) and HTTP x402 v2 Base USDC API (8 deterministic tools, $0.01–$0.03/call, no API key): Solana SPL rug-pull audit, 5-chain EVM token & DEX liquidity scan, EIP-3009 settlement-hook inspection, EVM/Solana wallet risk, SSRF/TLS URL safety, npm/PyPI OSV supply-chain check, MCP tool-poisoning scan, and domain DNS takeover audit.
 
 ## Sports Data
 
 - [ParlayAPI](https://github.com/JacobiusMakes/parlay-api-mcp) - Python stdio server for sports odds, player props, public event discovery, and account usage; account data tools require each user's own API key and allowances.
+- [SportsDataHQ](https://github.com/sports-data-hq/sports-data-mcp-server) - Hosted MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket: schedules, play-by-play, stats and ratings, with OAuth sign-in and free monthly credits.
 
 ## Creative & Media
 
+- [GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp) - Official remote MCP server for YouTube data: video transcripts in any available language, YouTube search, channel videos, playlists, comments and video details, plus AI transcripts from audio for videos with no captions. Streamable HTTP at `https://getyoutubetranscript.com/api/mcp` with OAuth or an API key.
 - [I2v.ai](https://github.com/i2v-ai/i2v-mcp) - Official remote and local MCP server for image generation and image-to-video or text-to-video across 12 image and 16 video models, with model discovery, parameter schemas and a USD quote before every paid task. Remote: `https://i2v.ai/api/mcp` (Streamable HTTP, OAuth 2.1). Local: `npx -y @i2v-ai/cli mcp` (stdio, `I2V_API_KEY`).
 - [MakeAIVideo](https://github.com/makeaivideo-ai/mcp) - Official MCP server for creating short-form AI videos (script, AI voiceover, AI or stock scenes, captions, music) and posting them to TikTok, Instagram or YouTube. Remote: `https://mcp.makeaivideo.ai` (Streamable HTTP, OAuth 2.1 or API key). Local: `npx -y @makeaivideo/mcp` (stdio, `MAKEAIVIDEO_API_KEY`).
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local TypeScript MCP server and CLI for composing, editing, analyzing, and rendering videos from coding agents.
@@ -165,11 +187,14 @@
 - [VideoGen](https://github.com/video-gen/videogen-mcp) - Official [VideoGen MCP server](https://videogen.io/videogen-mcp) for creating and editing videos, images, voiceovers, music, and avatars through local stdio or hosted HTTP with OAuth/API keys.
 - [VideoOverlayKit](https://github.com/alichherawalla/video-overlay-kit) - Renders 4-6s animated b-roll overlay videos (mp4) for short-form social (LinkedIn, IG Reels, YouTube Shorts, TikTok) and landscape YouTube. Paste your script into Claude Code / Cursor / Codex; the MCP server writes the scene spec and renders the mp4. Built on Remotion + Tabler + Lottie. Free, MIT, local.
 - [VidWords](https://github.com/haljishi/vidwords-mcp) - Remote MCP server for YouTube video: searches transcripts across a whole channel, reads captions, and analyzes a video's frames, returning answers with citable timestamps. Streamable HTTP with OAuth 2.1.
+- [ViralForge](https://github.com/fendouai/ViralForge) — Analyze local video structure and export editable VFML projects through stdio MCP.
+- [Velma MCP](https://github.com/modulate-ai/velma-mcp) - Official MCP server for Modulate's Velma voice AI: synthetic voice and AI music detection, PII redaction, transcription and more.
 
 ## Travel
 
 - [Google Flights MCP](https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/google-flights) - Hosted MCP server that scrapes Google Flights for one-way, round-trip and multi-city itineraries and returns prices, airlines, stops and durations as JSON. Streamable HTTP at `https://mcp.apify.com/?tools=johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search`; needs an Apify account, billed per result.
 - [Ignav Flights](https://github.com/gusgordon/ignav-skill) - Hosted MCP server providing live flight prices, booking links, and airport lookup.
+- [Korean Romanize](https://korean-romanize.pages.dev/home) - Free hosted MCP server that converts Korean Hangul addresses, place names and text to the official Revised Romanization of Korean, useful for travel itineraries and address forms. No account or API key. Streamable HTTP at `https://korean-romanize.pages.dev/mcp`.
 - [MAQAMI Travel](https://github.com/negm17111995/mcp-server) - Official MCP server for MAQAMI, a hotel and flight booking platform with 3M+ hotels. Search live hotel rates and flights, look up cities, airports and hotel details, then send a secure checkout link on book.maqami.co. Remote Streamable HTTP endpoint, no API key required.
 - [Pocket Drives](https://github.com/RevList/pocket-drives-mcp) - Remote MCP to search peer-to-peer luxury, exotic, and EV rentals from independent hosts. Booking finishes in the iOS app. Streamable HTTP at `https://pocketdrives.ai/mcp`.
 - [SkyAccess](https://github.com/sky-access/skyaccess-mcp) - Search 5,000+ live empty leg flights, get charter price estimates and booking links. No account or API key. Streamable HTTP at `https://mcp.skyaccess.com/mcp`.
