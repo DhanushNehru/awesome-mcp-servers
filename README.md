@@ -77,6 +77,8 @@
 - [SuperAgenticMCP](https://github.com/ANAMIZED/SuperAgenticMCP) - MCP-native multi-agent router for task planning, tool-call routing, and result memory.
 - [YodMCP](https://github.com/ANAMIZED/YodMCP) - Autonomous MCP server and agent OS with multi-graph memory, tasks, skills, A2A, and OpenTelemetry (Python, stdio+HTTP).
 - [ZapToll](https://github.com/agrandrey-sys/zaptoll) — Hosted remote MCP server (https://zaptoll.com/mcp) of pay-per-call tools for AI agents, including Slipcheck receipt risk scores (an indicator, not a fraud verdict) and Fieldpanel synthetic customer panels; prepaid credits or x402 USDC on Base.
+- [Edge Signals](https://signals.edge.report) - Remote Streamable HTTP MCP server (https://signals.edge.report/mcp) for AI agents: live EVM gas, token risk and graded token verdicts, wallet balances, token prices and history, crypto news, Polymarket odds and DeFi funding signals. Pay per call with x402 USDC on Base. Client kits: https://github.com/konstantinbozukov/edge-signals-kits
+- [Pathmint](https://pathmint.edge.report) - Remote Streamable HTTP MCP server (https://pathmint.edge.report/mcp) that checks an x402 seller before an agent pays: live or dead ping, listing check, seller payment history, Messari gate, and a seller-vet bundle. Pay per call with x402 USDC on Base.
 
 ## Databases & Data Management
 
