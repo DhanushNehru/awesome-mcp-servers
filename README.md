@@ -159,6 +159,7 @@
 - [CalculatorLib](https://calculatorlib.com/mcp/docs) - Hosted remote MCP server (Streamable HTTP at `https://calculatorlib.com/mcp`, no key required) to search and run 8,000+ calculators, convert units in 67 categories and solve math step by step; results include the inputs used and the formula with your values. Official registry `com.calculatorlib/calculators`.
 
 - [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) - Check jobs, crew tasks and estimates in a contractor workspace through a hosted OAuth connection.
+- [Frank AI Researcher](https://github.com/nar-vardanyan/frank-mcp) - Frank is an AI user researcher that runs short voice interviews. Hosted Streamable HTTP server at `https://api.hifrank.ai/mcp` with OAuth 2.1 and PKCE (registry `ai.hifrank/frank`). Works with ChatGPT, Claude, Grok and Muse, plus other MCP clients that support remote servers with OAuth. Free plan available.
 
 ## Security & OSINT
 
