@@ -159,6 +159,7 @@
 - [CalculatorLib](https://calculatorlib.com/mcp/docs) - Hosted remote MCP server (Streamable HTTP at `https://calculatorlib.com/mcp`, no key required) to search and run 8,000+ calculators, convert units in 67 categories and solve math step by step; results include the inputs used and the formula with your values. Official registry `com.calculatorlib/calculators`.
 
 - [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) - Check jobs, crew tasks and estimates in a contractor workspace through a hosted OAuth connection.
+- [All AI Data API](https://github.com/aifusionone/allai-mcp) - Hosted remote MCP with over 1,100 tools for documents, PDFs, codes and data.
 
 ## Security & OSINT
 
