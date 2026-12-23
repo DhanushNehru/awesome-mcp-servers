@@ -137,6 +137,7 @@
 - [Revenue Scout](https://revenuescout.ai/product/agents) - Hosted MCP server for reviewing saved leads from public social posts, checking original sources and preparing draft replies.
 - [LinkedCamp](https://github.com/LinkedCamp/linkedcamp-mcp) - Official hosted MCP server for LinkedIn and email outreach: build campaigns and sequences, manage leads, triage the unified inbox and pull reports (133 tools). Streamable HTTP at `https://mcp.linkedcamp.com/mcp` with OAuth 2.1 + PKCE or an API key; requires a LinkedCamp Pro or Agency plan. Official registry `com.linkedcamp/mcp`. [Docs](https://docs.linkedcamp.com/mcp/overview).
 - [traxy](https://github.com/traxy-ai/traxy-plugin) - Hosted remote MCP server (Streamable HTTP at `https://api.traxy.ai/api/v1/mcp`, OAuth) for finding ICP-matched B2B leads and preparing LinkedIn and email outbound, with traxy skills for Claude Code, Cursor and Codex. traxy is the AI GTM engine for B2B teams. [Docs](https://docs.traxy.ai/integrations/ai-clients).
+- [Autotouch AI](https://github.com/Autotouch-AI/autotouch-mcp) - Official hosted remote MCP server (`https://app.autotouch.ai/api/connected-apps/mcp`, OAuth 2.0) for [Autotouch AI](https://www.autotouch.ai): B2B account Research Tables, 5-provider verified email and mobile enrichment, multichannel sequences (email, LinkedIn, 6-line parallel & power dialer), Unified Inbox, and 2-way Attio & HubSpot CRM sync.
 
 ## Productivity & Collaboration
 
