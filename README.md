@@ -77,6 +77,7 @@
 - [SuperAgenticMCP](https://github.com/ANAMIZED/SuperAgenticMCP) - MCP-native multi-agent router for task planning, tool-call routing, and result memory.
 - [YodMCP](https://github.com/ANAMIZED/YodMCP) - Autonomous MCP server and agent OS with multi-graph memory, tasks, skills, A2A, and OpenTelemetry (Python, stdio+HTTP).
 - [ZapToll](https://github.com/agrandrey-sys/zaptoll) — Hosted remote MCP server (https://zaptoll.com/mcp) of pay-per-call tools for AI agents, including Slipcheck receipt risk scores (an indicator, not a fraud verdict) and Fieldpanel synthetic customer panels; prepaid credits or x402 USDC on Base.
+- [SwapRoute MCP](https://github.com/BotShelfVampire/swaproute-mcp) - Non-custodial swap MCP server and CLI for AI agents across EVM chains, Solana, TON and Sui; returns quotes and unsigned transactions that the user's own wallet signs, with a disclosed 0.25% swap fee. Agent guide: https://botshelfvampire.github.io/agents/
 
 ## Databases & Data Management
 
