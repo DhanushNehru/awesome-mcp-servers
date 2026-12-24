@@ -210,6 +210,7 @@
 - [MAQAMI Travel](https://github.com/negm17111995/mcp-server) - Official MCP server for MAQAMI, a hotel and flight booking platform with 3M+ hotels. Search live hotel rates and flights, look up cities, airports and hotel details, then send a secure checkout link on book.maqami.co. Remote Streamable HTTP endpoint, no API key required.
 - [Pocket Drives](https://github.com/RevList/pocket-drives-mcp) - Remote MCP to search peer-to-peer luxury, exotic, and EV rentals from independent hosts. Booking finishes in the iOS app. Streamable HTTP at `https://pocketdrives.ai/mcp`.
 - [SkyAccess](https://github.com/sky-access/skyaccess-mcp) - Search 5,000+ live empty leg flights, get charter price estimates and booking links. No account or API key. Streamable HTTP at `https://mcp.skyaccess.com/mcp`.
+- [SlipHaul](https://github.com/agrandrey-sys/sliphaul-examples) - Remote MCP server (Streamable HTTP at `https://sliphaul.com/mcp`) with 14 pay-per-call freight paperwork tools for trucking carriers and AI agents: invoice packets, detention claims, broker or carrier checks, IFTA quarterly prep, driver pay sheets, cargo damage claim drafts, broker demand letter drafts and toll-to-load matching. Tool calls need a prepaid API key; x402 routes take USDC on Base.
 
 ## Clients & Integration
 
