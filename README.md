@@ -81,6 +81,7 @@
 
 ## Databases & Data Management
 
+- [Tenderline.uk](https://tenderline.uk/ai-assistant) - Hosted, read-only UK public procurement MCP server (`https://mcp.tenderline.uk/mcp`, Streamable HTTP, OAuth 2.1) for searching live tenders, inspecting notices, profiling buyers and suppliers, and reviewing lot-level competition. [Client repo](https://github.com/vividanalyticsuk/tenderline-ai-integrations)
 - [PostgreSQL MCP](https://github.com/modelcontextprotocol/servers) - Official reference server to execute read-only queries against PostgreSQL databases.
 - [SQLite MCP](https://github.com/modelcontextprotocol/servers) - Connect to local SQLite databases.
 - Redis MCP - Interact with Redis caches.
