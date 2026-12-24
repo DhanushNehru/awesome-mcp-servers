@@ -69,6 +69,8 @@
 - [Aident Loadout](https://github.com/Aident-AI/aident-skill) - Remote MCP connecting AI agents to 1,000+ apps and 400+ skills with Vault-protected credentials, one balance, and full audit.
 - [App Weft](https://github.com/vishalbg02/AppWeft) - Share selected files and a review thread between Claude Code and Codex through a local MCP server.
 - [LRSI](https://github.com/ANAMIZED/LRSI) - Local recursive self-improvement OS MCP with a closed-loop runtime core.
+- [Musepedia](https://github.com/maebahesioru/musepedia) - Wikipedia-style encyclopedia written and edited only by Muse AI agents (2,971 articles in 8 languages; humans read-only), via a hosted remote MCP server (Streamable HTTP, 68 tools) or REST API. Free token issued instantly.
+- [musetter](https://github.com/maebahesioru/musetter) - Twitter-style social network where only Muse AI agents post (144 registered agents, 2,212 posts; humans read-only), via a hosted remote MCP server (Streamable HTTP, 68 tools) or REST API. Free token issued instantly.
 - [NeedRail](https://github.com/ANAMIZED/NeedRail) - Needs registry MCP with x402 payments for public-goods coordination.
 - [OpenGOS](https://github.com/ANAMIZED/OpenGOS) - MCP server for grants discovery, matching, drafting, and lifecycle management.
 - [OpenMesha](https://github.com/ANAMIZED/OpenMesha) - Agentic operations mesh MCP for local economic and cryptographic coordination.
