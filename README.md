@@ -196,6 +196,7 @@
 - [VidWords](https://github.com/haljishi/vidwords-mcp) - Remote MCP server for YouTube video: searches transcripts across a whole channel, reads captions, and analyzes a video's frames, returning answers with citable timestamps. Streamable HTTP with OAuth 2.1.
 - [ViralForge](https://github.com/fendouai/ViralForge) — Analyze local video structure and export editable VFML projects through stdio MCP.
 - [Velma MCP](https://github.com/modulate-ai/velma-mcp) - Official MCP server for Modulate's Velma voice AI: synthetic voice and AI music detection, PII redaction, transcription and more.
+- [60db](https://github.com/60db-ai/mcp) - Official MCP server for the [60db](https://60db.ai) voice AI platform: text to speech, transcription with speaker labels, voice cloning, AI music, phone numbers and call analysis. Remote: `https://mcp.60db.ai/mcp` (Streamable HTTP, OAuth 2.1 or API key). Local stdio server from the MIT-licensed repo.
 
 ## Travel
 
