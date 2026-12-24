@@ -122,6 +122,7 @@
 - [RestoSignals](https://github.com/paperandbeyond23-gif/restosignals-mcp) - Official hosted MCP server for US restaurants and bars 1-6 months before they open, scored from public liquor-license, food-permit and business filings, for sales and marketing prospecting.
 - [llms-txt-seo-auditor](https://github.com/thanvantuan/llms-txt-seo-auditor) - Zero-dependency Technical SEO and AI-search auditor (`llms.txt`, JSON-LD, `GPTBot`/`ClaudeBot` `robots.txt`, sitemap) plus Vietnam e-invoice XML and ND 117 settlement tools. Free stateless Streamable HTTP at `https://radar-day-gia.radardaygia.workers.dev/mcp` (no auth or API key); official registry `io.github.thanvantuan/vn-seller-nd117-xml-mcp`.
 - [ASOAPI](https://github.com/Weld00/open-aso) - App Store Intelligence remote Streamable HTTP MCP server (`https://asoapi.dev/mcp`, `X-API-Key` with free tier) and open-source CLI (`asoapi-cli`) for daily top grossing and breakout charts across 8+ markets, 1-star review pain-point mining, and keyword intelligence. Official registry `io.github.Weld00/asoapi`. [Docs](https://asoapi.dev/docs).
+- [SpideyData MCP Server](https://github.com/spideydata/spideydata-mcp) - Hosted remote Streamable HTTP MCP server (`https://kieapi.com/mcp`, Team API key required) for SERP and keyword research, SEO and traffic intelligence, web fetching and crawling, Reddit, YouTube and Google Maps data through two tools, `find_capabilities` and `call_capability`. [Docs](https://kieapi.com/api-docs/mcp)
   
 ## E-commerce & Retail
 
