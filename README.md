@@ -93,6 +93,7 @@
 
 - [RowSafe](https://github.com/rowsafe/rowsafe) - Database health, backup and recovery workflows, and managed database provisioning via local or remote MCP. The agent, CLI and MCP server are Apache-2.0, with a separate hosted service.
 - [AU Compliance MCP](https://theaiconsultancy.com.au/mcp-server/) - Free MIT MCP server (15 hosted Streamable HTTP tools / 17 local stdio tools) for querying 17 Australian public compliance and open-government datasets (WGEA 2024-25, ASIC AFS licensees, ATO Public CBC, R&DTI, AusTender AI, ADM Register) plus ATO Mod-89 ABN/GST checks and Privacy Act APP 1.7-1.9 screening. No account or API key; Streamable HTTP at `https://theaiconsultancy.com.au/api/mcp` or stdio via [GitHub](https://github.com/jeremy665/au-compliance-mcp).
+- [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) - Hosted, read-only MCP server for recorded house sales in England and Wales: district comparisons, budget searches, South London resale outcomes and home estimates. Free, no account or API key.
 
 ## Web & Search
 
