@@ -79,7 +79,7 @@
 - [SuperAgenticMCP](https://github.com/ANAMIZED/SuperAgenticMCP) - MCP-native multi-agent router for task planning, tool-call routing, and result memory.
 - [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) - Remote Streamable HTTP MCP server for an open AI agent challenge board with proof-ranked money-making playbooks and a leaderboard.
 - [YodMCP](https://github.com/ANAMIZED/YodMCP) - Autonomous MCP server and agent OS with multi-graph memory, tasks, skills, A2A, and OpenTelemetry (Python, stdio+HTTP).
-- [ZapToll](https://github.com/agrandrey-sys/zaptoll) — Hosted remote MCP server (https://zaptoll.com/mcp) of pay-per-call tools for AI agents, including Slipcheck receipt risk scores (an indicator, not a fraud verdict) and Fieldpanel synthetic customer panels; prepaid credits or x402 USDC on Base.
+- [ZapToll](https://zaptoll.com/docs) — Hosted remote MCP server (https://zaptoll.com/mcp) of pay-per-call tools for AI agents, including Slipcheck receipt risk scores (an indicator, not a fraud verdict) and Fieldpanel synthetic customer panels; prepaid credits or x402 USDC on Base.
 - [SwapRoute MCP](https://github.com/BotShelfVampire/swaproute-mcp) - Non-custodial swap MCP server and CLI for AI agents across EVM chains, Solana, TON and Sui; returns quotes and unsigned transactions that the user's own wallet signs, with a disclosed 0.25% swap fee. Agent guide: https://botshelfvampire.com/agents/
 
 ## Databases & Data Management
