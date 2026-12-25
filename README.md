@@ -196,6 +196,7 @@
 
 ## Creative & Media
 
+- [Bump.fm Artist Audio & Rig Tools MCP](https://github.com/BumpIntoPresent/bump-tools-mcp) - Official remote Streamable HTTP MCP server (`https://tools.bump.fm/api/mcp`) exposing all 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty audit, mix QC, DJ/stage rig, tuner, MIDI & hardware DSP tools from [tools.bump.fm](https://tools.bump.fm/mcp) (+ 8 modular Agent Skills).
 - [GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp) - Official remote MCP server for YouTube data: video transcripts in any available language, YouTube search, channel videos, playlists, comments and video details, plus AI transcripts from audio for videos with no captions. Streamable HTTP at `https://getyoutubetranscript.com/api/mcp` with OAuth or an API key.
 - [I2v.ai](https://github.com/i2v-ai/i2v-mcp) - Official remote and local MCP server for image generation and image-to-video or text-to-video across 12 image and 16 video models, with model discovery, parameter schemas and a USD quote before every paid task. Remote: `https://i2v.ai/api/mcp` (Streamable HTTP, OAuth 2.1). Local: `npx -y @i2v-ai/cli mcp` (stdio, `I2V_API_KEY`).
 - [Magic Hour](https://github.com/magichourhq/magic-hour-mcp) - Official remote MCP server for AI video, image, and audio generation and editing (text-to-video, image-to-video, lip sync, face swap, AI voice, music) backed by the Magic Hour API. Remote: `https://mcp.magichour.ai/` (Streamable HTTP, OAuth 2.1 or Bearer API key).
