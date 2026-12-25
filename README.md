@@ -96,6 +96,7 @@
 
 - [RowSafe](https://github.com/rowsafe/rowsafe) - Database health, backup and recovery workflows, and managed database provisioning via local or remote MCP. The agent, CLI and MCP server are Apache-2.0, with a separate hosted service.
 - [AU Compliance MCP](https://theaiconsultancy.com.au/mcp-server/) - Free MIT MCP server (15 hosted Streamable HTTP tools / 17 local stdio tools) for querying 17 Australian public compliance and open-government datasets (WGEA 2024-25, ASIC AFS licensees, ATO Public CBC, R&DTI, AusTender AI, ADM Register) plus ATO Mod-89 ABN/GST checks and Privacy Act APP 1.7-1.9 screening. No account or API key; Streamable HTTP at `https://theaiconsultancy.com.au/api/mcp` or stdio via [GitHub](https://github.com/jeremy665/au-compliance-mcp).
+- [CarsXE MCP Server](https://github.com/carsxe/carsxe-mcp-server) - Official hosted MCP server for CarsXE vehicle data: VIN decoding, license plate lookup, vehicle specs, market value, vehicle history, recalls, OBD-II code decoding, and vehicle images. Remote Streamable HTTP at `https://mcp.carsxe.com/mcp`, with OAuth 2.1 or an API key.
 
 ## Web & Search
 
