@@ -184,6 +184,7 @@
 ## Sports Data
 
 - [ParlayAPI](https://github.com/JacobiusMakes/parlay-api-mcp) - Python stdio server for sports odds, player props, public event discovery, and account usage; account data tools require each user's own API key and allowances.
+- [SportScore MCP](https://github.com/Backspace-me/sportscore-mcp) - Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis; free, no API key, via `npx -y sportscore-mcp` or the hosted endpoint `https://mcp.sportscore.com/mcp`.
 - [SportsDataHQ](https://github.com/sports-data-hq/sports-data-mcp-server) - Hosted MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket: schedules, play-by-play, stats and ratings, with OAuth sign-in and free monthly credits.
 
 ## Creative & Media
