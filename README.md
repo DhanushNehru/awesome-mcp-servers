@@ -107,6 +107,7 @@
 - [Tanod MCP](https://tanod.dev/mcp) - Hosted remote MCP with pay-per-call tools (x402 USDC on Base or Polygon, free daily allowance per IP) for web page to Markdown, screenshots, web search, PDF and image processing, and DNS and TLS lookups.
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) - Official hosted MCP server for web search with ranked results and page fetch as clean markdown (`search_web_pages`, `fetch_page_content`), at `https://api.keenable.ai/mcp` with an API key.
 - [gripui](https://github.com/DO-SAY-GO/gripui) - Local CLI and stdio MCP server (`com.gripui/grip`) for driving local Chrome over CDP or Firefox over WebDriver BiDi via structured page state and numbered action refs, with mid-run `human-drives` / `agent-drives` handoff for logins, 2FA, and CAPTCHAs. Paid commercial license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier; [pricing](https://gripui.com)).
+- [Regulatory Recall MCP](https://github.com/tehygh-hue/regulatory-recall-mcp) - Searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA (openFDA), CPSC and NHTSA recalls through keyless official APIs.
 
 ## Analytics & Marketing
 
@@ -181,7 +182,6 @@
 - [agentcheck](https://github.com/DhanushNehru/agentcheck) - Zero-dep CLI + GitHub Action that scans MCP configs and AI-agent instruction files (CLAUDE.md, AGENTS.md, .cursor/rules) for hidden prompt injection: invisible unicode decoded in the report, exfil commands, poisoned tool configs.
 - [Webin Studio x402 Intelligence Gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) - Zero-auth hosted Streamable HTTP MCP gateway (17 tools, 29 Base Mainnet USDC x402 endpoints with free previews) for prompt-injection & invisible Unicode firewall, URL SSRF/phishing checks, domain DNS/SPF/DMARC & HTTP headers audits, OSV CVE package/manifest scans, MCP config auditing, and WHOIS/RDAP & SEC/OFAC intelligence.
 - [Scavenger Security Labs](https://api.leanupjs.org/docs) - Hosted Streamable HTTP MCP server (`https://api.leanupjs.org/mcp`) and HTTP x402 v2 Base USDC API (8 deterministic tools, $0.01–$0.03/call, no API key): Solana SPL rug-pull audit, 5-chain EVM token & DEX liquidity scan, EIP-3009 settlement-hook inspection, EVM/Solana wallet risk, SSRF/TLS URL safety, npm/PyPI OSV supply-chain check, MCP tool-poisoning scan, and domain DNS takeover audit.
-- [Regulatory Recall MCP](https://github.com/tehygh-hue/regulatory-recall-mcp) - Searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA (openFDA), CPSC and NHTSA recalls through keyless official APIs.
 
 ## Sports Data
 
