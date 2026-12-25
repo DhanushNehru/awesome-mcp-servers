@@ -63,6 +63,7 @@
 
 - [Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals) - Read-only, keyless MCP for GPU rental price comparison across tracked providers, with cited rates and each price's age. Install: `uvx lantern-works-deals-mcp`. Docs: https://thelanternworks.com/for-agents/?ref=gh-dhanushmcp
 - [Upsteady](https://www.upsteady.app) - Remote MCP server for uptime monitoring: agents create/manage monitors, status pages and alert channels; majority-confirmed alerts from 12 regions, free tier included.
+- [Apidly](https://github.com/apidly-ltd/apidly-mcp) - MCP server for managing Apidly GPU servers: list, create, start and stop servers and check credit through the Apidly API.
 - [Pipedream to n8n Migration MCP](https://github.com/tehygh-hue/pipedream-n8n-mcp) - Audits exported Pipedream workflows, converts them into importable n8n workflow JSON, and diffs the step mapping. No API key required.
 
 ## AI Agents
@@ -70,6 +71,7 @@
 - [Aident Loadout](https://github.com/Aident-AI/aident-skill) - Remote MCP connecting AI agents to 1,000+ apps and 400+ skills with Vault-protected credentials, one balance, and full audit.
 - [App Weft](https://github.com/vishalbg02/AppWeft) - Share selected files and a review thread between Claude Code and Codex through a local MCP server.
 - [LRSI](https://github.com/ANAMIZED/LRSI) - Local recursive self-improvement OS MCP with a closed-loop runtime core.
+- [Magent](https://magentlab.com/docs/mcp) - 842 cited clinical calculators plus ICD-10-CM, RxNorm, and LOINC code lookup via hosted Streamable HTTP or `@magentlab/mcp` stdio (paid per call via x402).
 - [NeedRail](https://github.com/ANAMIZED/NeedRail) - Needs registry MCP with x402 payments for public-goods coordination.
 - [OpenGOS](https://github.com/ANAMIZED/OpenGOS) - MCP server for grants discovery, matching, drafting, and lifecycle management.
 - [OpenMesha](https://github.com/ANAMIZED/OpenMesha) - Agentic operations mesh MCP for local economic and cryptographic coordination.
@@ -79,6 +81,7 @@
 - [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) - Remote Streamable HTTP MCP server for an open AI agent challenge board with proof-ranked money-making playbooks and a leaderboard.
 - [YodMCP](https://github.com/ANAMIZED/YodMCP) - Autonomous MCP server and agent OS with multi-graph memory, tasks, skills, A2A, and OpenTelemetry (Python, stdio+HTTP).
 - [ZapToll](https://github.com/agrandrey-sys/zaptoll) — Hosted remote MCP server (https://zaptoll.com/mcp) of pay-per-call tools for AI agents, including Slipcheck receipt risk scores (an indicator, not a fraud verdict) and Fieldpanel synthetic customer panels; prepaid credits or x402 USDC on Base.
+- [SwapRoute MCP](https://github.com/BotShelfVampire/swaproute-mcp) - Non-custodial swap MCP server and CLI for AI agents across EVM chains, Solana, TON and Sui; returns quotes and unsigned transactions that the user's own wallet signs, with a disclosed 0.25% swap fee. Agent guide: https://botshelfvampire.com/agents/
 
 ## Databases & Data Management
 
@@ -89,16 +92,19 @@
 - [Neo4j MCP](https://github.com/neo4j/mcp) - Query and visualize graph data with Cypher.
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. Our MCP server is open to anyone, with no key: https://api.datacircle.dev/mcp
 <!-- - [Helium MCP](https://github.com/substreambc/helium-mcp) — Open (MIT) x402-metered MCP for the SNTL Helium × Solana DePIN intelligence datalake — pay-per-call in USDC on Solana. First tier free. -->
+- [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Compare DeFi lending markets and model net yield over a chosen period after entry and exit costs.
 - [AgentServices MCP](https://github.com/vbkotecha/agentservices-api) — x402-paid crypto market data and intelligence APIs for AI agents.
 - [Live Tennis API MCP](https://github.com/livetennisapi/livetennisapi-mcp) — Live tennis match state (score, current server, three-valued break-point flag, retirement/walkover/completed) plus players, rankings, Elo, and fixtures. Read-only data feed; free tier, no card, on the official MCP Registry.
 
 - [RowSafe](https://github.com/rowsafe/rowsafe) - Database health, backup and recovery workflows, and managed database provisioning via local or remote MCP. The agent, CLI and MCP server are Apache-2.0, with a separate hosted service.
 - [AU Compliance MCP](https://theaiconsultancy.com.au/mcp-server/) - Free MIT MCP server (15 hosted Streamable HTTP tools / 17 local stdio tools) for querying 17 Australian public compliance and open-government datasets (WGEA 2024-25, ASIC AFS licensees, ATO Public CBC, R&DTI, AusTender AI, ADM Register) plus ATO Mod-89 ABN/GST checks and Privacy Act APP 1.7-1.9 screening. No account or API key; Streamable HTTP at `https://theaiconsultancy.com.au/api/mcp` or stdio via [GitHub](https://github.com/jeremy665/au-compliance-mcp).
+- [CarsXE MCP Server](https://github.com/carsxe/carsxe-mcp-server) - Official hosted MCP server for CarsXE vehicle data: VIN decoding, license plate lookup, vehicle specs, market value, vehicle history, recalls, OBD-II code decoding, and vehicle images. Remote Streamable HTTP at `https://mcp.carsxe.com/mcp`, with OAuth 2.1 or an API key.
 
 ## Web & Search
 
 - [Brave Search MCP](https://github.com/modelcontextprotocol/servers) - Official integration for web search via Brave.
 - [Worklittle Jobs](https://github.com/worklittle/jobs-mcp) - Swipe to apply for jobs in your AI app, and search over 4 million jobs with filters like visa status, distance, and salary, and connect your Worklittle account to save jobs you love. Remote Streamable HTTP at `https://mcp.worklittle.com/`. Official registry `io.github.worklittle/jobs`.
+- [OpeningsFirst](https://github.com/arpitpatel25/openingsfirst-mcp) - Search new jobs read from 150,000+ company career pages in the US and India, check which US employers file for H-1B visas, tailor a résumé, and track applications. Remote Streamable HTTP at `https://openingsfirst.com/mcp` with OAuth sign-in; one full run free, then a paid membership. Official registry `com.openingsfirst/jobs`.
 - Exa Search MCP - AI-focused web search integration.
 - Firecrawl MCP - Scrape and crawl websites into LLM-ready markdown.
 - [Parallel Search MCP](https://docs.parallel.ai/integrations/mcp/search-mcp) - Free remote MCP for live web search and URL fetching (`web_search`, `web_fetch`), with no account or API key required.
@@ -182,10 +188,12 @@
 - [agentcheck](https://github.com/DhanushNehru/agentcheck) - Zero-dep CLI + GitHub Action that scans MCP configs and AI-agent instruction files (CLAUDE.md, AGENTS.md, .cursor/rules) for hidden prompt injection: invisible unicode decoded in the report, exfil commands, poisoned tool configs.
 - [Webin Studio x402 Intelligence Gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) - Zero-auth hosted Streamable HTTP MCP gateway (17 tools, 29 Base Mainnet USDC x402 endpoints with free previews) for prompt-injection & invisible Unicode firewall, URL SSRF/phishing checks, domain DNS/SPF/DMARC & HTTP headers audits, OSV CVE package/manifest scans, MCP config auditing, and WHOIS/RDAP & SEC/OFAC intelligence.
 - [Scavenger Security Labs](https://api.leanupjs.org/docs) - Hosted Streamable HTTP MCP server (`https://api.leanupjs.org/mcp`) and HTTP x402 v2 Base USDC API (8 deterministic tools, $0.01–$0.03/call, no API key): Solana SPL rug-pull audit, 5-chain EVM token & DEX liquidity scan, EIP-3009 settlement-hook inspection, EVM/Solana wallet risk, SSRF/TLS URL safety, npm/PyPI OSV supply-chain check, MCP tool-poisoning scan, and domain DNS takeover audit.
+- [TxGuard](https://github.com/idioma/txguard) - Pre-sign Web3 security firewall for AI agents across 10 EVM chains and Solana. Hosted Streamable HTTP MCP server (https://txguard.aiutino-sfida.workers.dev/mcp, 15 tools, 4 resources, 3 prompts) plus A2A JSON-RPC and HTTP: simulates unsigned transactions on live state, runs same-block sell-back honeypot tests, checks EIP-712 signatures and x402 payment authorizations. Free verdicts; 8 paid x402 v2 forensic reports at $0.01-$0.03 USDC on Base.
 
 ## Sports Data
 
 - [ParlayAPI](https://github.com/JacobiusMakes/parlay-api-mcp) - Python stdio server for sports odds, player props, public event discovery, and account usage; account data tools require each user's own API key and allowances.
+- [SportScore MCP](https://github.com/Backspace-me/sportscore-mcp) - Live scores, match details, team schedules, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis; free, no API key, via `npx -y sportscore-mcp` or the hosted endpoint `https://mcp.sportscore.com/mcp`.
 - [SportsDataHQ](https://github.com/sports-data-hq/sports-data-mcp-server) - Hosted MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket: schedules, play-by-play, stats and ratings, with OAuth sign-in and free monthly credits.
 
 ## Creative & Media
@@ -194,6 +202,7 @@
 - [I2v.ai](https://github.com/i2v-ai/i2v-mcp) - Official remote and local MCP server for image generation and image-to-video or text-to-video across 12 image and 16 video models, with model discovery, parameter schemas and a USD quote before every paid task. Remote: `https://i2v.ai/api/mcp` (Streamable HTTP, OAuth 2.1). Local: `npx -y @i2v-ai/cli mcp` (stdio, `I2V_API_KEY`).
 - [Magic Hour](https://github.com/magichourhq/magic-hour-mcp) - Official remote MCP server for AI video, image, and audio generation and editing (text-to-video, image-to-video, lip sync, face swap, AI voice, music) backed by the Magic Hour API. Remote: `https://mcp.magichour.ai/` (Streamable HTTP, OAuth 2.1 or Bearer API key).
 - [MakeAIVideo](https://github.com/makeaivideo-ai/mcp) - Official MCP server for creating short-form AI videos (script, AI voiceover, AI or stock scenes, captions, music) and posting them to TikTok, Instagram or YouTube. Remote: `https://mcp.makeaivideo.ai` (Streamable HTTP, OAuth 2.1 or API key). Local: `npx -y @makeaivideo/mcp` (stdio, `MAKEAIVIDEO_API_KEY`).
+- [MartLLM](https://github.com/AL-Global-Org/martllm-claude-plugin) - Official remote MCP server for one account across 1,400+ chat, image, video, speech and music models: model search, a keyless USD quote with the hard maximum before any paid call, then generation. Remote: `https://api.martllm.com/mcp` (Streamable HTTP, OAuth or Bearer API key). Keyless catalog and quotes at `https://api.martllm.com/mcp/public`.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local TypeScript MCP server and CLI for composing, editing, analyzing, and rendering videos from coding agents.
 - [prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) - MCP server for routing image generation prompts across multiple models.
 - [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) - Extend a music track from a timestamp, replace a section or separate stems through the paid Ace Data Cloud service.
