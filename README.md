@@ -63,6 +63,7 @@
 
 - [Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals) - Read-only, keyless MCP for GPU rental price comparison across tracked providers, with cited rates and each price's age. Install: `uvx lantern-works-deals-mcp`. Docs: https://thelanternworks.com/for-agents/?ref=gh-dhanushmcp
 - [Upsteady](https://www.upsteady.app) - Remote MCP server for uptime monitoring: agents create/manage monitors, status pages and alert channels; majority-confirmed alerts from 12 regions, free tier included.
+- [12happy MCP](https://github.com/12happyhq/12happy-mcp) - Official stdio MCP server for 12happy uptime monitoring: create, pause and check monitors, read uptime reports, list and acknowledge incidents, and start maintenance windows. Needs a 12happy API key (free plan included).
 
 ## AI Agents
 
