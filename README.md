@@ -148,6 +148,7 @@
 - [traxy](https://github.com/traxy-ai/traxy-plugin) - Hosted remote MCP server (Streamable HTTP at `https://api.traxy.ai/api/v1/mcp`, OAuth) for finding ICP-matched B2B leads and preparing LinkedIn and email outbound, with traxy skills for Claude Code, Cursor and Codex. traxy is the AI GTM engine for B2B teams. [Docs](https://docs.traxy.ai/integrations/ai-clients).
 - [B2B Influencers](https://b2binfluencer.marketing/for-agents/) - Search B2B newsletters, podcasts and creators by topic and check sponsor mentions against their sources. Free, read-only MCP server with no API key required.
 - [Stepthrough AI Tools Directory](https://github.com/rbreen983/stepthrough-mcp) - Submit an AI tool for a free, hand-reviewed directory listing and check its status (`submit_tool`, `check_status`, `list_categories`). Free remote MCP server, Streamable HTTP at `https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp`, no auth. Official registry `io.github.rbreen983/stepthrough-mcp`.
+- [Stepthrough SaaS Directory](https://github.com/rbreen983/stepthrough-saas-mcp) - Submit a business software (SaaS) product for a free, hand-reviewed directory listing and check its status (`submit_saas`, `check_status`, `list_categories`). Free remote MCP server, Streamable HTTP at `https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/saas-mcp`, no auth. Official registry `io.github.rbreen983/stepthrough-saas-mcp`.
 
 ## Productivity & Collaboration
 
