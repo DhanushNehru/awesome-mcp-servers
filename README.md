@@ -211,6 +211,7 @@
 - [ViralForge](https://github.com/fendouai/ViralForge) — Analyze local video structure and export editable VFML projects through stdio MCP.
 - [Velma MCP](https://github.com/modulate-ai/velma-mcp) - Official MCP server for Modulate's Velma voice AI: synthetic voice and AI music detection, PII redaction, transcription and more.
 - [BaZi Brief MCP](https://github.com/bazibrief/bazi-brief-mcp) - Open-source stdio MCP server that computes Four Pillars (BaZi) charts deterministically, correcting birth time with historical IANA time zones, DST and true solar time, and placing solar terms by apparent solar longitude. Install: `npx -y bazi-brief-mcp`. MIT.
+- [TuneSizzle](https://github.com/PeacekeeperMCP/tunesizzle-mcp) - Official remote MCP server for generating AI-produced songs and music videos: search the public catalog, browse your library, toggle track visibility, check generation jobs, and retrieve release packages (9 tools). Streamable HTTP at `https://tunesizzle.com/mcp` with OAuth 2.1; 100 free credits on signup (no card), then pay-per-song ($1/song) or credit packs.
 
 ## Travel
 
