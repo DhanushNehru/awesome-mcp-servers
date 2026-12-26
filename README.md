@@ -211,6 +211,7 @@
 - [ViralForge](https://github.com/fendouai/ViralForge) — Analyze local video structure and export editable VFML projects through stdio MCP.
 - [Velma MCP](https://github.com/modulate-ai/velma-mcp) - Official MCP server for Modulate's Velma voice AI: synthetic voice and AI music detection, PII redaction, transcription and more.
 - [BaZi Brief MCP](https://github.com/bazibrief/bazi-brief-mcp) - Open-source stdio MCP server that computes Four Pillars (BaZi) charts deterministically, correcting birth time with historical IANA time zones, DST and true solar time, and placing solar terms by apparent solar longitude. Install: `npx -y bazi-brief-mcp`. MIT.
+- [RPG AI Selfie](https://github.com/PeacekeeperMCP/rpg-ai-selfie-mcp) - Official remote MCP server for generating face-locked fantasy RPG portraits from selfies: manage selfie pools, browse character options, submit portrait orders, and check job statuses and gold balance (9 tools). Streamable HTTP at `https://rpgaiselfie.com/mcp` with OAuth 2.1; free preview portrait (no card required), then gold packs from $19 or optional plans from $6.99/mo.
 
 ## Travel
 
