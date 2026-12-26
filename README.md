@@ -211,6 +211,7 @@
 - [ViralForge](https://github.com/fendouai/ViralForge) — Analyze local video structure and export editable VFML projects through stdio MCP.
 - [Velma MCP](https://github.com/modulate-ai/velma-mcp) - Official MCP server for Modulate's Velma voice AI: synthetic voice and AI music detection, PII redaction, transcription and more.
 - [BaZi Brief MCP](https://github.com/bazibrief/bazi-brief-mcp) - Open-source stdio MCP server that computes Four Pillars (BaZi) charts deterministically, correcting birth time with historical IANA time zones, DST and true solar time, and placing solar terms by apparent solar longitude. Install: `npx -y bazi-brief-mcp`. MIT.
+- [Pulado Arcade Studio](https://github.com/PeacekeeperMCP/pulado-arcade-studio-mcp) - Official remote MCP server for designing, customizing, and publishing HTML5 browser arcade games: apply templates, edit player/enemy/level specs and mods, generate art and music, run checks, and publish live links (35 tools). Streamable HTTP at `https://www.pulado.com/mcp` with OAuth 2.1; free tier with starter credits and optional BYO OpenAI key, paid plans from $10/mo.
 
 ## Travel
 
