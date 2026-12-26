@@ -122,6 +122,7 @@
 - [GSCmate](https://gscmate.com) - Hosted, read-only Google Search Console MCP server for search analytics, properties, sitemaps, and URL inspection. Uses Google OAuth 2.1; plans start at USD 19 per month.
 - [Autoposting](https://github.com/Autoposting-ai/autoposting-mcp) - Hosted MCP server for social media publishing. Drafts and rewrites posts, generates ideas with AI agents, builds carousels, clips and renders video, searches a knowledge base, and schedules or publishes to X, LinkedIn, Instagram, Threads and YouTube. Streamable HTTP at `https://app.autoposting.ai/mcp` with OAuth 2.1 + DCR; nothing to install locally.
 - [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) - API and MCP server for AI-agent social media planning, adaptation, review, scheduling, publishing, media, and analytics. [Documentation](https://app.bulkpublish.com/docs)
+- [Overdrive Lab Agent](https://github.com/shifteddevlabs/overdrive-lab-agents) - Hosted MCP connector for social content research, drafting, and scheduling after approval. Streamable HTTP with OAuth. [Setup and pricing](https://overdrivelab.com/agents).
 - [Sofia MCP](https://github.com/badjilounes/sofia-mcp) - Schedule campaign posts and compare engagement across connected social networks through a hosted OAuth server.
 - [TokPortal](https://developers.tokportal.com/mcp) - Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
 
