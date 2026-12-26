@@ -64,6 +64,7 @@
 - [Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals) - Read-only, keyless MCP for GPU rental price comparison across tracked providers, with cited rates and each price's age. Install: `uvx lantern-works-deals-mcp`. Docs: https://thelanternworks.com/for-agents/?ref=gh-dhanushmcp
 - [Upsteady](https://www.upsteady.app) - Remote MCP server for uptime monitoring: agents create/manage monitors, status pages and alert channels; majority-confirmed alerts from 12 regions, free tier included.
 - [Apidly](https://github.com/apidly-ltd/apidly-mcp) - MCP server for managing Apidly GPU servers: list, create, start and stop servers and check credit through the Apidly API.
+- [GridRocket Relay](https://github.com/PeacekeeperMCP/gridrocket-relay-mcp) - Official remote MCP server that connects AI assistants to a local Windows Delphi or Free Pascal compiler via an outbound HTTPS connector: list paired relays, check compiler info, upload source zips, compile, and manage jobs (6 tools; no shell or file browsing). Streamable HTTP at `https://gridrocket.dev/mcp/relay` with OAuth 2.1 or Bearer token; $9.99/mo standalone or included with paid GridRocket servers (requires your own compiler license).
 
 ## AI Agents
 
