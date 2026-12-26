@@ -64,6 +64,7 @@
 - [Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals) - Read-only, keyless MCP for GPU rental price comparison across tracked providers, with cited rates and each price's age. Install: `uvx lantern-works-deals-mcp`. Docs: https://thelanternworks.com/for-agents/?ref=gh-dhanushmcp
 - [Upsteady](https://www.upsteady.app) - Remote MCP server for uptime monitoring: agents create/manage monitors, status pages and alert channels; majority-confirmed alerts from 12 regions, free tier included.
 - [Apidly](https://github.com/apidly-ltd/apidly-mcp) - MCP server for managing Apidly GPU servers: list, create, start and stop servers and check credit through the Apidly API.
+- [ion7](https://github.com/PeacekeeperMCP/ion7-mcp) - Official remote MCP server for building, previewing, and publishing full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps: inspect runtimes and projects, create or duplicate apps, steer builds, approve plans, and publish live URLs (14 tools; cannot delete projects or change billing). Streamable HTTP at `https://ion7.com/mcp` with OAuth 2.1; free tier available (no card), paid plans from $20/mo.
 
 ## AI Agents
 
