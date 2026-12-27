@@ -132,6 +132,7 @@
 - [SpideyData MCP Server](https://github.com/spideydata/spideydata-mcp) - Hosted remote Streamable HTTP MCP server (`https://kieapi.com/mcp`, Team API key required) for SERP and keyword research, SEO and traffic intelligence, web fetching and crawling, Reddit, YouTube and Google Maps data through two tools, `find_capabilities` and `call_capability`. [Docs](https://kieapi.com/api-docs/mcp)
   
 ## E-commerce & Retail
+- [Fine Goods Gift Catalog](https://github.com/enigma-1111/gift-catalog) - Read-only MCP server for personalized gift guides and picks by recipient, occasion, product type and budget.
 
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local macOS CLI and stdio MCP payments with foreground owner approval for signing.
 - [Packrift MCP](https://github.com/Packrift/packrift-mcp) - Packaging catalog search, pricing, inventory, and cart URLs.
