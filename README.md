@@ -214,6 +214,7 @@
 
 ## Travel
 
+- [CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp) - Read-only car rental search for cities and airports in 46 countries; tools `list_locations` and `search_cars`. Streamable HTTP at `https://cheapcarent.com/mcp`, no API key.
 - [Google Flights MCP](https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/google-flights) - Hosted MCP server that scrapes Google Flights for one-way, round-trip and multi-city itineraries and returns prices, airlines, stops and durations as JSON. Streamable HTTP at `https://mcp.apify.com/?tools=johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search`; needs an Apify account, billed per result.
 - [Ignav Flights](https://github.com/gusgordon/ignav-skill) - Hosted MCP server providing live flight prices, booking links, and airport lookup.
 - [Korean Romanize](https://korean-romanize.pages.dev/home) - Free hosted MCP server that converts Korean Hangul addresses, place names and text to the official Revised Romanization of Korean, useful for travel itineraries and address forms. No account or API key. Streamable HTTP at `https://korean-romanize.pages.dev/mcp`.
