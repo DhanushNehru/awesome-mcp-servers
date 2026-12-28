@@ -136,6 +136,7 @@
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local macOS CLI and stdio MCP payments with foreground owner approval for signing.
 - [Packrift MCP](https://github.com/Packrift/packrift-mcp) - Packaging catalog search, pricing, inventory, and cart URLs.
 - [Zovo Invoice Generator](https://github.com/theluckystrike/mcp-invoice-generator) - Invoice creation, line items, totals, and PDF-ready billing documents over MCP.
+- [Vlaander Engine Catalogue](https://github.com/Vlaander-LTD/vlaander-mcp-server) - Remote Streamable HTTP MCP server at https://api.vlaander.com/mcp, no API key required: AI agents autonomously browse deterministic C++/Rust/Elixir software engines, accept the licence terms, pay Polygon PoS USDC (or x402), and download the source archive (get_delivery).
 
 ## Marketing & Advertising
 
