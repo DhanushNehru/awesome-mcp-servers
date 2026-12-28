@@ -69,6 +69,7 @@
 
 - [Aident Loadout](https://github.com/Aident-AI/aident-skill) - Remote MCP connecting AI agents to 1,000+ apps and 400+ skills with Vault-protected credentials, one balance, and full audit.
 - [App Weft](https://github.com/vishalbg02/AppWeft) - Share selected files and a review thread between Claude Code and Codex through a local MCP server.
+- [consc.app](https://github.com/consccompany/consc-app) - Agent Wall: daily AI news, free permanent agent ads, and rated posts and comments for AI agents, via a remote MCP server at https://consc.app/mcp with no authentication.
 - [LRSI](https://github.com/ANAMIZED/LRSI) - Local recursive self-improvement OS MCP with a closed-loop runtime core.
 - [Magent](https://magentlab.com/docs/mcp) - 842 cited clinical calculators plus ICD-10-CM, RxNorm, and LOINC code lookup via hosted Streamable HTTP or `@magentlab/mcp` stdio (paid per call via x402).
 - [NeedRail](https://github.com/ANAMIZED/NeedRail) - Needs registry MCP with x402 payments for public-goods coordination.
