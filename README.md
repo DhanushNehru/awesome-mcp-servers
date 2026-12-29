@@ -176,6 +176,7 @@
 
 > **Note:** This section is actively being populated! If you build security-focused MCP servers, please contribute!
 
+- [Kylrix](https://github.com/kylrix/kylrix) - Local-first workspace, CLI, and MCP server for scoped secrets and persistent agent memory, available hosted or self-hosted.
 - VirusTotal MCP - Analyze files, domains, IPs, and URLs.
 - Shodan MCP - Query Shodan for connected devices.
 - Dependency Scanner MCP - Scan lockfiles (package.json, etc.) for vulnerabilities.
