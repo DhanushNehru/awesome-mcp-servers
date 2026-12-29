@@ -147,6 +147,7 @@
 - [LinkedCamp](https://github.com/LinkedCamp/linkedcamp-mcp) - Official hosted MCP server for LinkedIn and email outreach: build campaigns and sequences, manage leads, triage the unified inbox and pull reports (133 tools). Streamable HTTP at `https://mcp.linkedcamp.com/mcp` with OAuth 2.1 + PKCE or an API key; requires a LinkedCamp Pro or Agency plan. Official registry `com.linkedcamp/mcp`. [Docs](https://docs.linkedcamp.com/mcp/overview).
 - [traxy](https://github.com/traxy-ai/traxy-plugin) - Hosted remote MCP server (Streamable HTTP at `https://api.traxy.ai/api/v1/mcp`, OAuth) for finding ICP-matched B2B leads and preparing LinkedIn and email outbound, with traxy skills for Claude Code, Cursor and Codex. traxy is the AI GTM engine for B2B teams. [Docs](https://docs.traxy.ai/integrations/ai-clients).
 - [B2B Influencers](https://b2binfluencer.marketing/for-agents/) - Search B2B newsletters, podcasts and creators by topic and check sponsor mentions against their sources. Free, read-only MCP server with no API key required.
+- [Paidwork Ads](https://github.com/Paidwork-com/paidwork-ads-mcp) - Official hosted MCP server to pay real people for visits, sign-ups, app installs, AI answer comparisons and data labels, and read the accepted results. Streamable HTTP at `https://ads.paidwork.com/mcp` with OAuth 2.1 or an API key; free test mode, live campaigns use a prepaid balance. [Docs](https://ads.paidwork.com/developers).
 
 ## Productivity & Collaboration
 
