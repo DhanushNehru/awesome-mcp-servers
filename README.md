@@ -171,6 +171,7 @@
 
 - [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) - Check jobs, crew tasks and estimates in a contractor workspace through a hosted OAuth connection.
 - [Firmowid](https://github.com/Alergeek-Ventures/firmowid) - Hosted server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. Streamable HTTP at `https://firmowid.pl/mcp`.
+- [Octobooks](https://octobooks.ai/docs/connector.html) - Official hosted MCP server for full accounting software for UK, German and Austrian companies: your AI reads and books entries, bank, invoices and VAT under the rules you set. Streamable HTTP at `https://mcp.octobooks.ai/octobooks/mcp` with OAuth 2.1. Official registry `ai.octobooks/octobooks`.
 
 ## Security & OSINT
 
