@@ -134,6 +134,7 @@
 ## E-commerce & Retail
 
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local macOS CLI and stdio MCP payments with foreground owner approval for signing.
+- [Dropify MCP](https://github.com/xozxro/dropify-mcp) - Official merch store lookup for artists and brands without a key. Price, stock by size and restock history need a paid token.
 - [Packrift MCP](https://github.com/Packrift/packrift-mcp) - Packaging catalog search, pricing, inventory, and cart URLs.
 - [Zovo Invoice Generator](https://github.com/theluckystrike/mcp-invoice-generator) - Invoice creation, line items, totals, and PDF-ready billing documents over MCP.
 
