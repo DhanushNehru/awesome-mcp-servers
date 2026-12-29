@@ -101,6 +101,7 @@
 
 ## Web & Search
 
+- [Altworthy MCP](https://github.com/robertkeus/altworthy-mcp) - Search for alternatives to Big Tech apps, check who owns each service and compare up to four products.
 - [Brave Search MCP](https://github.com/modelcontextprotocol/servers) - Official integration for web search via Brave.
 - [Worklittle Jobs](https://github.com/worklittle/jobs-mcp) - Swipe to apply for jobs in your AI app, and search over 4 million jobs with filters like visa status, distance, and salary, and connect your Worklittle account to save jobs you love. Remote Streamable HTTP at `https://mcp.worklittle.com/`. Official registry `io.github.worklittle/jobs`.
 - [OpeningsFirst](https://github.com/arpitpatel25/openingsfirst-mcp) - Search new jobs read from 150,000+ company career pages in the US and India, check which US employers file for H-1B visas, tailor a résumé, and track applications. Remote Streamable HTTP at `https://openingsfirst.com/mcp` with OAuth sign-in; one full run free, then a paid membership. Official registry `com.openingsfirst/jobs`.
