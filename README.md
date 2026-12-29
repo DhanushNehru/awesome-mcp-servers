@@ -150,6 +150,7 @@
 
 ## Productivity & Collaboration
 
+- [Link in Seconds](https://linkinseconds.com/docs/mcp) - Publish a file or album as a shareable browser link and retrieve its view analytics from an MCP client.
 - [Orbit by Noveum](https://orbit.noveum.ai/mcp) - Hosted Streamable HTTP server for issues, projects, sprints, docs and files with workspace-scoped OAuth.
 - [Slack MCP](https://github.com/modelcontextprotocol/servers) - Read messages and interact with Slack workspaces.
 - [Google Drive MCP](https://github.com/modelcontextprotocol/servers) - Access and read files securely.
