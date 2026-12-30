@@ -134,6 +134,7 @@
 ## E-commerce & Retail
 
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local macOS CLI and stdio MCP payments with foreground owner approval for signing.
+- [ChargebackDesk](https://thechargebackdesk.com/assistants/mcp) - Respond to Stripe chargebacks and disputes before the deadline: see each dispute, gather evidence from your own records and review the response (sent from the website, by your tap or Autopilot).
 - [Packrift MCP](https://github.com/Packrift/packrift-mcp) - Packaging catalog search, pricing, inventory, and cart URLs.
 - [Zovo Invoice Generator](https://github.com/theluckystrike/mcp-invoice-generator) - Invoice creation, line items, totals, and PDF-ready billing documents over MCP.
 
