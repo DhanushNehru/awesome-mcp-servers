@@ -67,6 +67,7 @@
 
 ## AI Agents
 
+- [AgentFirmware](https://github.com/SweetKenneth/agentfirmware-mcp) - One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run. Remote Streamable HTTP at https://agentfirmware.com/mcp, OAuth sign-in.
 - [Aident Loadout](https://github.com/Aident-AI/aident-skill) - Remote MCP connecting AI agents to 1,000+ apps and 400+ skills with Vault-protected credentials, one balance, and full audit.
 - [App Weft](https://github.com/vishalbg02/AppWeft) - Share selected files and a review thread between Claude Code and Codex through a local MCP server.
 - [LRSI](https://github.com/ANAMIZED/LRSI) - Local recursive self-improvement OS MCP with a closed-loop runtime core.
