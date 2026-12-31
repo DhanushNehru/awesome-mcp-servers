@@ -155,6 +155,7 @@
 - [Google Drive MCP](https://github.com/modelcontextprotocol/servers) - Access and read files securely.
 - Notion MCP - Query Notion databases and pages.
 - [Wenlan MCP](https://github.com/7xuanlu/wenlan) - Local-first AI knowledge base and LLM wiki with source-cited pages, session handoffs, and hybrid retrieval across MCP clients.
+- [remio Harness Plugin](https://github.com/ShakeLv/remio-harness-plugin) - Local stdio MCP server that searches and reads notes and files indexed in the remio desktop knowledge base.
 - [AccInt](https://github.com/maxbaluev/accreted-intelligence) - Local-first MCP memory substrate for coding agents with scored retrieval, commitments, and reality-gated outcomes.
 - [ContextStream](https://github.com/contextstream/mcp-server) - Shared project context for AI coding agents — hosted MCP with code search, decisions, lessons, and plans.
 - Linear MCP - Manage tasks and issues in Linear.
