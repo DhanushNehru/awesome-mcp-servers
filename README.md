@@ -211,6 +211,7 @@
 - [ViralForge](https://github.com/fendouai/ViralForge) — Analyze local video structure and export editable VFML projects through stdio MCP.
 - [Velma MCP](https://github.com/modulate-ai/velma-mcp) - Official MCP server for Modulate's Velma voice AI: synthetic voice and AI music detection, PII redaction, transcription and more.
 - [BaZi Brief MCP](https://github.com/bazibrief/bazi-brief-mcp) - Open-source stdio MCP server that computes Four Pillars (BaZi) charts deterministically, correcting birth time with historical IANA time zones, DST and true solar time, and placing solar terms by apparent solar longitude. Install: `npx -y bazi-brief-mcp`. MIT.
+- [Model MCP](https://github.com/sharafutdinovdi/revit-model-mcp) - Open source local MCP server and Windows add-in to read, check and edit live Autodesk Revit 2022 to 2027 models, with one Undo entry per transactional edit and a read-only lock.
 
 ## Travel
 
