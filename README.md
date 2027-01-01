@@ -64,6 +64,7 @@
 - [Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals) - Read-only, keyless MCP for GPU rental price comparison across tracked providers, with cited rates and each price's age. Install: `uvx lantern-works-deals-mcp`. Docs: https://thelanternworks.com/for-agents/?ref=gh-dhanushmcp
 - [Upsteady](https://www.upsteady.app) - Remote MCP server for uptime monitoring: agents create/manage monitors, status pages and alert channels; majority-confirmed alerts from 12 regions, free tier included.
 - [Apidly](https://github.com/apidly-ltd/apidly-mcp) - MCP server for managing Apidly GPU servers: list, create, start and stop servers and check credit through the Apidly API.
+- [Utah](https://aithatsee.com/docs/mcp) - Hosted server with web search, a cloud browser, a cloud Linux computer and chat with Utah's models. Needs a Utah API key.
 
 ## AI Agents
 
@@ -147,6 +148,7 @@
 - [LinkedCamp](https://github.com/LinkedCamp/linkedcamp-mcp) - Official hosted MCP server for LinkedIn and email outreach: build campaigns and sequences, manage leads, triage the unified inbox and pull reports (133 tools). Streamable HTTP at `https://mcp.linkedcamp.com/mcp` with OAuth 2.1 + PKCE or an API key; requires a LinkedCamp Pro or Agency plan. Official registry `com.linkedcamp/mcp`. [Docs](https://docs.linkedcamp.com/mcp/overview).
 - [traxy](https://github.com/traxy-ai/traxy-plugin) - Hosted remote MCP server (Streamable HTTP at `https://api.traxy.ai/api/v1/mcp`, OAuth) for finding ICP-matched B2B leads and preparing LinkedIn and email outbound, with traxy skills for Claude Code, Cursor and Codex. traxy is the AI GTM engine for B2B teams. [Docs](https://docs.traxy.ai/integrations/ai-clients).
 - [B2B Influencers](https://b2binfluencer.marketing/for-agents/) - Search B2B newsletters, podcasts and creators by topic and check sponsor mentions against their sources. Free, read-only MCP server with no API key required.
+- [Business Site Audit](https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp) - Checks a public page, its robots.txt and its sitemap for crawl and indexing problems. Hosted, read-only, no key.
 
 ## Productivity & Collaboration
 
@@ -171,6 +173,7 @@
 
 - [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) - Check jobs, crew tasks and estimates in a contractor workspace through a hosted OAuth connection.
 - [Firmowid](https://github.com/Alergeek-Ventures/firmowid) - Hosted server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. Streamable HTTP at `https://firmowid.pl/mcp`.
+- [Ace](https://tryacee.com/developers) - Hosted server that finds and runs actions in the apps you connected to Ace, such as Gmail, Slack, GitHub and Notion. Needs an Ace API key.
 
 ## Security & OSINT
 
