@@ -171,6 +171,7 @@
 
 - [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) - Check jobs, crew tasks and estimates in a contractor workspace through a hosted OAuth connection.
 - [Firmowid](https://github.com/Alergeek-Ventures/firmowid) - Hosted server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. Streamable HTTP at `https://firmowid.pl/mcp`.
+- [SendForMe](https://sendforme.co/?ref=awesome-mcp-servers) - Hosted remote MCP server. Your AI agent writes the letter or you bring a PDF. We print it, mail it First-Class or Certified, and track it to the mailbox. Paid, $2.49 per letter.
 
 ## Security & OSINT
 
