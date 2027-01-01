@@ -64,6 +64,7 @@
 - [Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals) - Read-only, keyless MCP for GPU rental price comparison across tracked providers, with cited rates and each price's age. Install: `uvx lantern-works-deals-mcp`. Docs: https://thelanternworks.com/for-agents/?ref=gh-dhanushmcp
 - [Upsteady](https://www.upsteady.app) - Remote MCP server for uptime monitoring: agents create/manage monitors, status pages and alert channels; majority-confirmed alerts from 12 regions, free tier included.
 - [Apidly](https://github.com/apidly-ltd/apidly-mcp) - MCP server for managing Apidly GPU servers: list, create, start and stop servers and check credit through the Apidly API.
+- [Pipedream to n8n Migration MCP](https://github.com/tehygh-hue/pipedream-n8n-mcp) - Audits exported Pipedream workflows, converts them into importable n8n workflow JSON, and diffs the step mapping. No API key required.
 
 ## AI Agents
 
@@ -112,6 +113,7 @@
 - [Tanod MCP](https://tanod.dev/mcp) - Hosted remote MCP with pay-per-call tools (x402 USDC on Base or Polygon, free daily allowance per IP) for web page to Markdown, screenshots, web search, PDF and image processing, and DNS and TLS lookups.
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) - Official hosted MCP server for web search with ranked results and page fetch as clean markdown (`search_web_pages`, `fetch_page_content`), at `https://api.keenable.ai/mcp` with an API key.
 - [gripui](https://github.com/DO-SAY-GO/gripui) - Local CLI and stdio MCP server (`com.gripui/grip`) for driving local Chrome over CDP or Firefox over WebDriver BiDi via structured page state and numbered action refs, with mid-run `human-drives` / `agent-drives` handoff for logins, 2FA, and CAPTCHAs. Paid commercial license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier; [pricing](https://gripui.com)).
+- [Regulatory Recall MCP](https://github.com/tehygh-hue/regulatory-recall-mcp) - Searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA (openFDA), CPSC and NHTSA recalls through keyless official APIs.
 
 ## Analytics & Marketing
 
