@@ -113,6 +113,8 @@
 - [Keenable MCP](https://github.com/keenableai/keenable-mcp) - Official hosted MCP server for web search with ranked results and page fetch as clean markdown (`search_web_pages`, `fetch_page_content`), at `https://api.keenable.ai/mcp` with an API key.
 - [gripui](https://github.com/DO-SAY-GO/gripui) - Local CLI and stdio MCP server (`com.gripui/grip`) for driving local Chrome over CDP or Firefox over WebDriver BiDi via structured page state and numbered action refs, with mid-run `human-drives` / `agent-drives` handoff for logins, 2FA, and CAPTCHAs. Paid commercial license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier; [pricing](https://gripui.com)).
 
+- [Shiqu MCP](https://github.com/reenva/shiqu-MCP) - Hosted remote MCP for discovering tech products and rankings; read-only product search and detail lookup need no token. Endpoint: https://www.shiqu.net/api/mcp
+
 ## Analytics & Marketing
 
 - [Rivalead](https://rivalead.com/integrations/mcp-server) - Track competitor pricing and product changes, compare positioning, and prepare sales battlecards using a Rivalead workspace token.
