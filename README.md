@@ -195,6 +195,7 @@
 - [SportsDataHQ](https://github.com/sports-data-hq/sports-data-mcp-server) - Hosted MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket: schedules, play-by-play, stats and ratings, with OAuth sign-in and free monthly credits.
 
 ## Creative & Media
+- [GenPlenty](https://github.com/CreativeValue/genplenty-mcp) - Official remote MCP server for comparing image and video models, quoting credit costs and retrieving generated files.
 
 - [GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp) - Official remote MCP server for YouTube data: video transcripts in any available language, YouTube search, channel videos, playlists, comments and video details, plus AI transcripts from audio for videos with no captions. Streamable HTTP at `https://getyoutubetranscript.com/api/mcp` with OAuth or an API key.
 - [I2v.ai](https://github.com/i2v-ai/i2v-mcp) - Official remote and local MCP server for image generation and image-to-video or text-to-video across 12 image and 16 video models, with model discovery, parameter schemas and a USD quote before every paid task. Remote: `https://i2v.ai/api/mcp` (Streamable HTTP, OAuth 2.1). Local: `npx -y @i2v-ai/cli mcp` (stdio, `I2V_API_KEY`).
