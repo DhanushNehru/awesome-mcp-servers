@@ -171,6 +171,7 @@
 
 - [Dryvn Pro](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) - Check jobs, crew tasks and estimates in a contractor workspace through a hosted OAuth connection.
 - [Firmowid](https://github.com/Alergeek-Ventures/firmowid) - Hosted server (OAuth) for small companies in Poland: invoices in KSeF, the national e-invoicing system, bank transactions matched to invoices, time tracking and leave. Streamable HTTP at `https://firmowid.pl/mcp`.
+- [Linnex MCP](https://linnex.io/documentation/en/mcp/) - Compare clauses in shared documents with decisions stored in project memory over Streamable HTTP (OAuth).
 
 ## Security & OSINT
 
